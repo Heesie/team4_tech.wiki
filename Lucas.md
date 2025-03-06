@@ -61,8 +61,11 @@ De Tasty API biedt toegang tot een uitgebreide verzameling recepten en kookinstr
 
 # Week 2:
 
+## Wat heb ik afgelopen week gedaan?
+
 - Ik ben de week begonnen met de mappenstructuur toevoegen aan ons studio code bestand
-- Ik heb de functies uitgebreid uitgetypt:
+- Veel vragen gesteld over hoe github in zijn werking gaat wanneer er een repo wordt gedeeld.
+- Ik heb de functies van onze app/website uitgebreid uitgetypt:
 Welke functies moeten er allemaal in de app komen?
 
 Beginscherm: dit moet optie geven om de hele app te doorlopen zonder in te loggen 
@@ -78,6 +81,7 @@ Rankingsysteem:  hier zie je als gebruiker welke rang je bent en heb je de optie
 Log in: Deze functie komt later tevoorschijn zodra er een recept wordt opgeslagen, of wanneer de gebruiker zijn/haar punten wil opslaan/tonen aan de andere vrienden/medespelers van deze app.
 Hier ga ik nog afbeeldingen bij zoeken voor meer visualisatie.
 - Doordat ik deze functies heb uitgetypt heb ik een beter beeld gekregen van de schermen die we daadwerkelijk willne toepassen aan onze app. Hier heb ik vervolgens ook me-fi schetsen van gemaakt: 
+
 ![image](https://github.com/user-attachments/assets/a7c3bf7c-9868-413a-a887-ffff9490d4db)
 
 - We hebben als team de schermen onderverdeeld. 
