@@ -80,4 +80,20 @@ Hier ga ik nog afbeeldingen bij zoeken voor meer visualisatie.
 - Doordat ik deze functies heb uitgetypt heb ik een beter beeld gekregen van de schermen die we daadwerkelijk willne toepassen aan onze app. Hier heb ik vervolgens ook me-fi schetsen van gemaakt: 
 ![image](https://github.com/user-attachments/assets/a7c3bf7c-9868-413a-a887-ffff9490d4db)
 
+- We hebben als team de schermen onderverdeeld. 
+- We hebben als team uiteindelijk gekozen voor de Tasty API, deze hebben wij gekozen omdat de API ons de meeste mogelijkheden geeft om onze functies die wij willen toepassen in onze website/app toe te passen. 
+
+## Verslag Week 2 
+
+### Oriënteren en Begrijpen  
+Deze week heb ik de mappenstructuur opgezet en de functies van de app uitgeschreven. Ik heb gekeken welke eisen nodig zijn om de app eenvoudig en handig te gebruiken: Een beginscherm zonder login, filteropties, een zoekfunctie, een receptenoverzicht en een rankingsysteem. We hebben als team gekozen voor de "Tasty API", omdat deze veel mogelijkheden biedt om recepten makkelijk te filteren en te zoeken. Hier hebben we samen over gespart en vonden de andere opties minder goed bij onze functies passen, hadden te weinig recepten of moesten we extra geld voor betalen om bepaalde functies te krijgen.
+
+### Verbeelden en Conceptualiseren  
+Om een beter beeld te krijgen van de app/website, heb ik schetsen (wireframes) gemaakt van de verschillende schermen. Dit hielp om de navigatie en werking duidelijk te maken. Bij het ontwerp hebben we gelet op gebruiksgemak, overzichtelijke filters en een beloningssysteem om gebruikers te motiveren en om ervoor te zorgen dat de gebruikers terug komen naar onze app. Deze keuzes hebben we vervolgens besproken en toegepast.
+
+### Prototypen en Uitwerken  
+We hebben de schermen verder uitgewerkt in Figma om een beter beeld te krijgen van de structuur en functionaliteit. Vanaf aankomend weeken gaan we beginnen aan het coderen van de verschillende pagina's. Daarna voegen we stap voor stap de filter- en zoekfuncties toe. De wireframes zorgen ervor dat we altijd een stapje terug kunnen doen en hier weer meer inspiratie voor op kunnen doen.
+
+
+
 
