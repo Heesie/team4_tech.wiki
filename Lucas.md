@@ -1,0 +1,83 @@
+Lucas
+
+# Individueel:
+
+## # **WEEK 1**
+
+- Deze week heb ik veel vooruitgang geboekt met de opdrachten op DLO en uit de slides, dit heeft mij een beter beeld gegeven van wat er dit project verwacht word. https://github.com/Heesie/tech
+- Ik heb drie concepten bedacht voor onze app/website 
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/0eb2f2aa-85e9-4a74-951c-8adc7e86ac86" />
+
+- Uiteindelijk hebben we samen voor een ander concept gekozen namelijk: Een recepten app/website. Dit is verder te lezen in onze algemene Productbiografie onder het kopje concept.
+
+### ## API Onderzoek
+
+- Nadat we het concept hadden gekozen heb ik gekeken naar welke API's het beste past bij ons concept en waarom. ik heb hierbij gebruik gemaakt van https://rapidapi.com/search?term=recipe&sortBy=ByRelevance. 
+
+**1. Spoonacular API**
+
+Deze API https://spoonacular.com/food-api lijkt erg geschickt voor ons concept, omdat deze goed aansluit bij de functies die we nodig hebben. Er zijn veel functies mogelijk met deze API, van hoeveelheden voedingswaardes in recepten/ingredienten tot recepten gebaseerd op ingredienten die je over hebt als gebruiker. Meer informatie is hier te vinden: https://spoonacular.com/application/frontend/downloads/spoonacular-api-slides.pdf. Deze API heeft een gratis versie beschikbaar alleen met beperkte verzoeken. Ook moet er rekening gehouden worden met de licenses van deze API. Dit is iets waar wij rekening mee moeten houden als we daadwerkelijk deze API gaan gebruiken.
+<img width="1060" alt="image" src="https://github.com/user-attachments/assets/c5fe31b4-837d-4aab-98cd-e684681b34f4" />
+
+**Met de gratis versie van Spoonacular zijn deze functies haalbaar:**
+- _Recepten Opslaan en Organiseren:_ Je kunt recepten van verschillende websites opslaan en deze ordenen in gepersonaliseerde online kookboeken. 
+- _Voedingsinformatie:_ Krijg gedetailleerde voedingsinformatie en prijsinschattingen voor opgeslagen recepten.
+
+**2. RecipePuppy API**
+
+- De Recipe Puppy API biedt een eenvoudige manier om duizenden recepten te doorzoeken op basis van ingrediënten, titels of een combinatie daarvan. Het werkt als een API, waarmee ontwikkelaars recepten kunnen opvragen uit een database via zoekopdrachten doormideel van JavaScript code. Door een ingrediënt of titel van en recept in te voeren, krijg je direct een lijst met bijpassende recepten. Dit is ideaal voor onze app, omdat gebruikers op basis van één ingrediënt snel een passend recept kunnen vinden, wat de zoekervaring verbetert. https://publicapis.io/recipe-puppy-api 
+De API is helemaal gratis en word verwerkt met Javascript code. 
+
+Voorbeeld: 
+![image](https://github.com/user-attachments/assets/ba1b2f78-2672-4890-91a8-1cfbf90da388)
+
+**3. TheMealDB API**
+
+**- Deze API biedt de volgende zoek/filter opties:**
+- Zoek maaltijden op naam.
+- Haal een lijst op van maaltijden die beginnen met een bepaalde letter.
+- Filter op hoofdingrediënt, zoals kipfilet.
+- Zoek gerechten binnen een specifieke categorie, zoals zeevruchten.
+- Haal recepten op uit een bepaalde keuken, zoals de Canadese keuken.
+
+Deze API is volledig gratis te gebruiken met veel handige functies voor onze app. Wat minder aan deze API is dat er maar 304 maaltijden beschikbaar zijn en 575 ingredienten.
+
+**4. Tasty API**
+
+De Tasty API biedt toegang tot een uitgebreide verzameling recepten en kookinstructies.
+
+**- Een aantal functies die deze API biedt die handig zijn voor ons concept:**
+- _Recepten zoeken:_ Vind recepten op basis van naam, ingrediënten of tags.
+- _Receptdetails ophalen:_ Verkrijg gedetailleerde informatie over een specifiek recept, inclusief ingrediënten, stapsgewijze instructies en voedingswaarden.
+- _Beschikbare tags opvragen:_ Krijg een lijst van alle beschikbare tags om recepten te categoriseren of te filteren.
+- _Willekeurige recepten ontvangen:_ Laat je inspireren door een willekeurig geselecteerd recept uit de database.
+
+
+
+**Een aantal andere API's die ook mogelijkheden bieden:**
+- FoodData Central: Volledig gratis te gebruiken.
+- Edamam: Gratis versie beschikbaar met beperkte verzoeken.
+- Yummly: Gratis versie beschikbaar met beperkte verzoeken.
+
+# Week 2:
+
+- Ik ben de week begonnen met de mappenstructuur toevoegen aan ons studio code bestand
+- Ik heb de functies uitgebreid uitgetypt:
+Welke functies moeten er allemaal in de app komen?
+
+Beginscherm: dit moet optie geven om de hele app te doorlopen zonder in te loggen 
+
+Filteropties: Japans, mexicaans, etc. -> glutenvrij, lactosevrij, vegetarisch, etc. -> makkelijk/moeilijk -> (pittigheid)
+
+Zoekfunctie: gebruiker kan op basis van trefwoorden een recept vinden. bijvoorbeeld: ingrediënt of burrito
+
+Recepten:  gebruiker kan scrollen door verschillende recepten, zodra de gebruiker op recept drukt wordt dit uitgelicht en komt er te staan wat nodig is, hoe lang het koken duurt, aantal punten wat je krijgt zodra het is gekookt, etc.
+
+Rankingsysteem:  hier zie je als gebruiker welke rang je bent en heb je de optie voor een leaderboard van je vrienden/medespelers.
+
+Log in: Deze functie komt later tevoorschijn zodra er een recept wordt opgeslagen, of wanneer de gebruiker zijn/haar punten wil opslaan/tonen aan de andere vrienden/medespelers van deze app.
+Hier ga ik nog afbeeldingen bij zoeken voor meer visualisatie.
+- Doordat ik deze functies heb uitgetypt heb ik een beter beeld gekregen van de schermen die we daadwerkelijk willne toepassen aan onze app. Hier heb ik vervolgens ook me-fi schetsen van gemaakt: 
+![image](https://github.com/user-attachments/assets/a7c3bf7c-9868-413a-a887-ffff9490d4db)
+
+
