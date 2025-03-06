@@ -23,9 +23,8 @@ Tijdens deze week heb ik mij beziggehouden met verschillende onderdelen van het 
 
 Thuis ben ik hiermee verder gegaan en heb ik een loader gemaakt in EJS/CSS en verbonden met de API van TheMealDB doormiddel van JS. Als je op de button klikt met ‘Ontdek een maaltijd’ krijg je na de loader allemaal recepten te zien afkomstig van die API. Ik heb de API nu in de code gezet, maar als de API een sleutel nodig heeft, is dit niet de juiste manier. In dat geval zou je de sleutel in een .env bestand moeten opslaan, zodat deze niet zichtbaar is op GitHub en niet door anderen kan worden misbruikt. Hierbij realiseerde ik mij dat het belangrijk is om gevoelige informatie, zoals API-sleutels, niet direct in de code te plaatsen.
 
-<img width="1470" alt="Scherm­afbeelding 2025-03-06 om 22 42 27" src="https://github.com/user-attachments/assets/a31900f6-da26-4db2-ade5-319fd12830b3" />
-
-<img width="1470" alt="Scherm­afbeelding 2025-03-06 om 22 42 58" src="https://github.com/user-attachments/assets/3d8a1671-3e91-4988-8a07-ec4f6206e1a1" />
+<img width="1466" alt="Scherm­afbeelding 2025-03-06 om 22 48 10" src="https://github.com/user-attachments/assets/2203b4c7-861a-41e7-88e0-62b6f8743cc5" />
+<img width="1470" alt="Scherm­afbeelding 2025-03-06 om 22 48 13" src="https://github.com/user-attachments/assets/abd0dbe9-0f53-4569-acac-94f0a26f448b" />
 
 Voor nu laat ik het uitwerken van de API met loading state voor wat het is, maar dit gaan wij zeker gebruiken in onze website/app. De API die ik nu heb gebruikt is niet degene die wij gaan gebruiken. Uiteindelijk hebben wij als team gekozen voor de Tasty API. Deze hebben wij gekozen, omdat deze API de meeste mogelijkheden geeft voor de functionaliteiten die wij in onze website/app willen gaan toepassen.
 
