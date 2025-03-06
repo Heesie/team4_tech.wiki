@@ -291,7 +291,9 @@ Matchen
 
 
 ### Lo-fi schermen (look & feel)
-![Schermen_Project_Tech](https://github.com/user-attachments/assets/1d03e232-2858-4c0c-b4dd-a985e8a283d9)
+
+![Schermen_Project_Tech](https://github.com/user-attachments/assets/7509357e-46ee-4bfd-8d19-cc323b248f58)
+
 
 
 Vragen feedback - 
