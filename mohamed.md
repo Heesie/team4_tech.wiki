@@ -1,0 +1,104 @@
+# Individueel productbiografie
+
+## WEEK 1
+
+
+Deze week zijn we begonnen met het bedenken van een idee voor de app voor de groepsopdracht. Hierbij heeft ieder teamlid een aantal ideeën bedacht en daarbij bedacht hoe die uit te werken. 
+
+Ik kwam met een aantal ideeën.
+
+1. Een muzieklyric app die muziek vindt op basis van de woorden die je dan onbewust meezingt door de dag, alleen niet wist van wie het is.
+
+2. Een gerechten app die op basis van de ingrediënten die je nog over hebt een gerecht voor je vindt en je kan het filteren op je voorkeuren.
+
+3. Een filmapp die je films biedt op basis van je humeur en deze voor je categoriseert.
+
+4. Een reisapp die vluchten voor je uitkiest.
+
+Ik heb verder gezocht naar een website die API's aanbood en die voorgelegd aan de groep. Op rapidapi.com kwam ik zo ook op andere ideeën en dit hielp met het brainstormen.
+
+Er is een taakverdeling voor deze week:
+
+* Louise: verdiepen in Jobstories
+* Mohamed: Concept verder uitwerken
+* Vera: idee Visueel look & feel geven.
+* Lucas: Passend API vinden
+
+Ik heb daarna onze uiteindelijke idee verder in concept uitgewerkt. Zie hieronder:
+
+
+**FOOD matching applicatie**
+
+_Beschrijving van de case_
+
+Het idee is dat je met een paar keuzes uit wilt zoeken wat je vanavond gaat eten. Je kan dan eerst kiezen voor verschillende landen en daarna de keuzes in gerechten maken. Je zou ook door middel van je ingredienten die je thuis hebt een idee voor een gerecht krijgen van het systeem. Zo hoef je niet heel lang na te denken over wat je gaat eten vanavond. De gerechten kan je daarna delen met je vrienden of huisgenoten. Je kan ook checken hoeveel eiwitten en calorieën het eten telt.
+
+
+**Gebruikerseisen**
+
+* Gebruikers willen makkelijk en snel een gerecht vinden zonder lang te hoeven nadenken
+* Willen bepalen of het gezond is of comfort food
+* Als er alleen een paar ingrediënten thuis, wat is er dan mogelijk
+* Verschillende keukens filteren
+* Rekening houden met diversiteit, allergieën
+
+**Eigen eisen**
+
+* Moeten kunnen registreren en inloggen
+* Passend gerechten kunnen matchen met de gebruiker
+* Inclusief en toegankelijk voor iedereen
+* Community zou erin gezet kunnen worden
+* Gamification van elementen in de app
+
+**Conceptueel model**
+
+_Technisch analyse_
+
+* De app kan filteren op keukens (Mexicaans, Italiaans, etc) Maar kan ook filteren op voorkeuren zoals “makkelijk en snel”, Gezond, low carb, vegetarisch.
+* Gebruiker kan ook een smaakprofiel aanmaken zoals pikant, zuur, zoet en op basis daarvan recepten aanbevelen.
+* Dieetwensen filteren: veganistisch, glutenvrij, keto, paleo, allergieën, noten, zuivel, geen suiker i.v.m. diabetes, etc.
+* Slimme aanbeveling op basis van "Wat kan ik maken met deze ingrediënten?"
+* Gezondheidsscore door de ingrediënten en voedingswaarden te analyseren
+
+**API opties (nog niet definitief)**
+
+1. AI Food Recipe Generator API | Custom Diet | Quick Meals
+2. RecipePuppy: Gratis en zonder limieten.
+3. FoodData Central: Volledig gratis te gebruiken.
+4. TheMealDB: Gratis versie beschikbaar.
+5. Spoonacular: Gratis versie beschikbaar met beperkte verzoeken.
+6. Edamam: Gratis versie beschikbaar met beperkte verzoeken.
+7. Yummly: Gratis versie beschikbaar met beperkte verzoeken.
+
+**Profiel gebruiker**
+
+* Gebruikers zouden ook recepten kunnen opslaan en geschiedenis bijhouden. -	
+* Je zou het kunnen afstemmen op het profiel, als ze hun voorkeuren bij het registreren opgeven. De gerechten worden dan beter afgestemd op de gebruiker.
+* Recepten delen met vrienden
+* Recensies geven op gebruikte recepten 
+* Boodschappenlijst toevoegen? Met aankoopgeschiedenis?
+
+**Toegankelijkheid op de app**
+
+* Meer talen op de app, net zoals de keukens.
+* Makkelijk te gebruiken, kleurenblindheid palet, schermlezen, spraakbesturing
+
+**Gamification**
+
+* _Uitdagingen en Beloningen_: maak uitdagingen zoals "Kook 3 gezonde maaltijden deze week" of "Probeer een nieuw gerecht uit elke keuken" en beloon gebruikers met punten of badges. Motiveert gebruikers en maakt het leuker.
+* Competitie met vrienden: Gebruikers kunnen vrienden uitdagen om bepaalde recepten te maken en resultaten te delen. Dit kan ook geïntegreerd worden in de community door bijvoorbeeld recepten per week te rangschikken op basis van populariteit of gebruikersbeoordelingen.
+* _Level-ups_: Gebruikers kunnen ‘levelen’ door recepten uit verschillende keukens of moeilijkere gerechten te proberen. Elk level kan beloningen opleveren, zoals kortingen op ingrediënten of toegang tot exclusieve recepten.
+
+**Elementen die gamification mogelijk maken**
+
+1. Leaderboard en badges: met functies zoals leaderboards (bijvoorbeeld wie de meeste recepten heeft gedeeld of het beste recept heeft gepost) en badges (bijvoorbeeld voor het bereiken van bepaalde doelen zoals het proberen van een nieuw recept) toevoegen.
+2. Gebruikers delen recepten, beoordelingen geven, en reageren op recepten van anderen. Dit kan helpen om de betrokkenheid te vergroten.
+
+
+
+## Week 2
+
+Ik heb op maandag 4 maart een begin gemaakt door 4 begin pagina's te maken en de server te koppelen aan de ejs bestanden, verder css gekoppeld aan de pagina's. De dev dependencies met dotenv, nodemon geïnstalleerd met de terminal zoals we hebben geleerd met de opdrachten. Ik had even moeite hiermee maar daarna is het gelukt. Verder heb ik een pagina met activeren van account gemaakt en een login pagina. 
+
+Verder ga ik wireframes maken in figma en die uitwerken volgens de schets die we hebben besproken tijdens de les op maandag 4 maart.
+
