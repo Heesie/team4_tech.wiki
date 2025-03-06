@@ -1,6 +1,3 @@
-Vera
-
-
 ## Week 1
 
 Maandag hebben we ons groepje gevormd en hebben we gebrainstormd over het concept voor ons project. Samen hebben we nagedacht en onderzoek gedaan over wat voor API’s we het beste kunnen gaan toepassen.
