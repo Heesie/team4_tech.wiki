@@ -15,7 +15,7 @@ _Features: slimme paklijst en weersafhankelijke aanbevelingen_
 _API’s: Weer-API (Open Weather, Weather API), Reis data-API (Skyscanner, Google Flights)_
 
 We zijn voor de recepten app gegaan. De gehele omschrijving staat in de productbiografie. Ik heb de vijf lo-fi schermen (look & feel) uitgewerkt.
-![Schermen_Project_Tech](https://github.com/user-attachments/assets/32a5c5e4-b165-41ad-93f2-01397625ce4b)
+![Schermen_Project_Tech](https://github.com/user-attachments/assets/14ea1595-5017-42e2-aad3-6690f802dd9c)
 In de lessen heb ik zelfstandig gewerkt aan de opdracht van het maken en het werkend krijgen van het aanmeldformulier. Op donderdag heb ik Berry even om hulp gevraagd, omdat ik daarmee vastliep. Berry heeft mij weer goed op weggeholpen en nu kan ik weer verder. Ik heb hier van geleerd dat ik niet moet aarzelen en gewoon om hulp moet vragen als ik vastloop.
 
 ## Week 2
