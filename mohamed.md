@@ -102,6 +102,10 @@ Ik heb op maandag 4 maart een begin gemaakt door 4 begin pagina's te maken en de
 
 Verder ga ik wireframes maken in figma en die uitwerken volgens de schets die we hebben besproken tijdens de les op maandag 4 maart.
 
+![image](https://github.com/user-attachments/assets/db135a1b-61d9-48ca-a60e-e21608994ea6)
+![image](https://github.com/user-attachments/assets/4ba343a5-889f-4347-8718-c38e4bb508c9)
+
+
 Ik heb daarna een begin gemaakt met de website en de server.js gekoppeld. Daarbij de ejs, nodemon, dotenv, mongodb geïnstalleerd via de terminal. Ik linkte daarna in de server 4 pagina's alvast met .get ('/', home) en function home (req, res) {res.render('index.ejs'); En daarna de stylesheet gelinkt in de ejs bestanden. 
 
 <img width="1257" alt="wiki" src="https://github.com/user-attachments/assets/247149af-a38d-484a-9756-dead9401a504" />
