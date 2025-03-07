@@ -106,4 +106,7 @@ Ik heb daarna een begin gemaakt met de website en de server.js gekoppeld. Daarbi
 
 <img width="1257" alt="wiki" src="https://github.com/user-attachments/assets/247149af-a38d-484a-9756-dead9401a504" />
 
+![image](https://github.com/user-attachments/assets/615e246a-96ac-4713-a0e7-549af6b3a6dc)
+
+
 
