@@ -102,3 +102,6 @@ Ik heb op maandag 4 maart een begin gemaakt door 4 begin pagina's te maken en de
 
 Verder ga ik wireframes maken in figma en die uitwerken volgens de schets die we hebben besproken tijdens de les op maandag 4 maart.
 
+Ik heb daarna een begin gemaakt met de website en de server.js gekoppeld. Daarbij de ejs, nodemon, dotenv, mongodb geïnstalleerd via de terminal. Ik linkte daarna in de server 4 pagina's alvast met .get ('/', home) en function home (req, res) {
+        res.render('index.ejs');
+
