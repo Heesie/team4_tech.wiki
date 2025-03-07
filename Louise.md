@@ -5,7 +5,8 @@ Week 1
 
 - Met week 1 zijn we begonnen. Vorige week zijn we als groep bezig gegeaan met het brainstormen van een goed concept. We hadden daarbij de juiste API’s nodig en natuurlijk ook een goed concept, waarbij we de technische eisen het best in kunnen verwerken.
 - Ik heb wat concepten uitgewerkt. Maar naar overleg zijn die concepten het allebei niet geworden. Omdat we er niet genoeg api’s aan konden koppelen.
-<img width="678" alt="Scherm­afbeelding 2025-03-07 om 10 08 48" src="https://github.com/user-attachments/assets/8a014ac6-3a47-452f-9b66-be7a349a727e" />
+
+<img width="563" alt="bla" src="https://github.com/user-attachments/assets/293117ab-eae6-421f-8b5a-273b3108cd87" />
 
 - We hebben gekozen voor een beter alternatief. Dat alternatief heb ik beter geconceptualieerd. Ik heb de doelgroep, de interacties, gebruikers belangen, de technische analyse en de jobsotries omschreven. Doordat ik dit persoonlij heb uitgewerkt heb ik nu een beter beeld van het concept van ons team. Andere uit mijn team hebben zich op de andere dingen gefocus. Zoals het schetsen van de look & feel, de api onderzoeken en het concept duidelijk verbeelden.
 
@@ -22,7 +23,7 @@ individueel ->
 In deze week ben ik aan de slag ge gaan met het pull requesten en eigen branches aanmaken en daar in te werken. Het ging wat even stroef maar uiteindelijk was het me gelukt. Nu weet ik GitHub te begrijpen door middel van het gebruiken van de branche en pull request etc. 
 
 In de les heb ik een functie opgepakt die wij als team moeten gebruiken voor ons project. Namelijk de filter functie. Ik was daar mee aan de slag gegaan. Dat is mij gelukt. Heb wat svg’s gebruikt van internet en het filter functie wat mooier gemaakt met css. De filter functie is een klein filter functietje. Ik heb dit gedaan zodat ik het begrijp, en zodat ik het later uitgebreider kan uitwerken voor onze server. 
-<img width="438" alt="Scherm­afbeelding 2025-03-07 om 09 59 48" src="https://github.com/user-attachments/assets/11529fc4-009a-4a50-b731-a46edd1a782f" />
+<img width="678" alt="Scherm­afbeelding 2025-03-07 om 10 08 48" src="https://github.com/user-attachments/assets/8a014ac6-3a47-452f-9b66-be7a349a727e" />
 
 Bij het maken van de opdrachten ben ik wel te
 gen een paar dingen aangelopen. Json package en ejs was nog niet geïnstalleerd in ons project. Dat heb ik eventjes gedaan. En toen kreeg ik de server aan de praat. Wel deed mijn javascript het niet. Dat komt omdat ik document.queryselector gebruikte. De filter functie had ik gemaakt in een ejs bestand. De javascript code reageerder daar niet goed op met document.queryselector. Dus heb ik de code javascript in het ejs bestand gezet
