@@ -5,8 +5,7 @@ Week 1
 
 - Met week 1 zijn we begonnen. Vorige week zijn we als groep bezig gegeaan met het brainstormen van een goed concept. We hadden daarbij de juiste API’s nodig en natuurlijk ook een goed concept, waarbij we de technische eisen het best in kunnen verwerken.
 - Ik heb wat concepten uitgewerkt. Maar naar overleg zijn die concepten het allebei niet geworden. Omdat we er niet genoeg api’s aan konden koppelen.
-
-<img width="563" alt="Scherm_afbeelding 2025-02-27 om 21 21 48" src="https://github.com/user-attachments/assets/07c8db35-832c-4b3e-8abb-911cd999d022" />
+<img width="678" alt="Scherm­afbeelding 2025-03-07 om 10 08 48" src="https://github.com/user-attachments/assets/8a014ac6-3a47-452f-9b66-be7a349a727e" />
 
 - We hebben gekozen voor een beter alternatief. Dat alternatief heb ik beter geconceptualieerd. Ik heb de doelgroep, de interacties, gebruikers belangen, de technische analyse en de jobsotries omschreven. Doordat ik dit persoonlij heb uitgewerkt heb ik nu een beter beeld van het concept van ons team. Andere uit mijn team hebben zich op de andere dingen gefocus. Zoals het schetsen van de look & feel, de api onderzoeken en het concept duidelijk verbeelden.
 
