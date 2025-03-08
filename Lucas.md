@@ -99,5 +99,9 @@ Om een beter beeld te krijgen van de app/website, heb ik schetsen (wireframes) g
 We hebben de schermen verder uitgewerkt in Figma om een beter beeld te krijgen van de structuur en functionaliteit. Vanaf aankomend weeken gaan we beginnen aan het coderen van de verschillende pagina's. Daarna voegen we stap voor stap de filter- en zoekfuncties toe. De wireframes zorgen ervor dat we altijd een stapje terug kunnen doen en hier weer meer inspiratie voor op kunnen doen.
 
 
+- https://www.youtube.com/watch?v=VQWu4e6agPc&ab_channel=BroCode
+
+
+
 
 
