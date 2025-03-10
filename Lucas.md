@@ -102,6 +102,8 @@ We hebben de schermen verder uitgewerkt in Figma om een beter beeld te krijgen v
 
 - https://www.youtube.com/watch?v=VQWu4e6agPc&ab_channel=BroCode
 
+- https://chatgpt.com/c/67cee26d-6e9c-8007-a65e-651be3f9dee1
+
 
 
 
