@@ -342,5 +342,6 @@ y. Generator: Deze functie is voor gebruikers die nog overige ingred
 <img width="262" alt="Scherm­afbeelding 2025-03-05 om 11 31 38" src="https://github.com/user-attachments/assets/daea4034-a6f3-47e2-89f3-57fb7fd694bd" />
 iënten in hun koelkast hebben liggen en die daar graag een recept van willen maken.
 
-
+## Mood board
+![Mood board Project Tech - Moodboard](https://github.com/user-attachments/assets/bd1db6f2-21f6-4d15-8768-fdfbb9970e49)
 
