@@ -105,6 +105,9 @@ We hebben de schermen verder uitgewerkt in Figma om een beter beeld te krijgen v
 - [- https://chatgpt.com/c/67cee26d-6e9c-8007-a65e-651be3f9dee1
 ](https://chatgpt.com/share/67ceeadf-4bc0-8007-bd96-880ad293337a)
 
+<img width="513" alt="image" src="https://github.com/user-attachments/assets/7eba8d82-6775-41bf-8d9c-59354bb18cff" />
+
+
 
 
 
