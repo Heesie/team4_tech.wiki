@@ -114,5 +114,7 @@ Ik heb daarna een begin gemaakt met de website en de server.js gekoppeld. Daarbi
 
 ![image](https://github.com/user-attachments/assets/615e246a-96ac-4713-a0e7-549af6b3a6dc)
 
+## Week 3
 
+Ik heb de mongoDB database aangemaakt en gekoppeld aan de server. Ik had ook als taak om de API te koppelen, maar Lucas lukte dat eerder. Alleen bleek dus dat het beter is om API database in mongoDB in te zetten en dat heb ik d.m.v MongoDB Compass gedaan door de API in een JSON bestand te zetten en over te zetten naar Mongo. Nu moet ik alleen nog de API van mongo koppelen met de server
 
