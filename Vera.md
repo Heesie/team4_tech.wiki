@@ -35,3 +35,23 @@ Naast de technische aspecten heb ik mij ook verdiept in het visuele ontwerp van 
 De schermen hebben wij als groep uitgewerkt in Figma om een overzicht te krijgen van de flow met alle functionaliteiten die wij in de schermen willen hebben in onze website/app. Vanaf vrijdag gaan wij beginnen met het coderen van de schermen in HTML en CSS. De schermen hebben wij verdeeld en ik ga mij focussen op de schermen voor het inloggen/aanmelden.
 
 <img width="828" alt="Scherm­afbeelding 2025-03-06 om 22 15 53" src="https://github.com/user-attachments/assets/65292d0c-8050-4ada-afba-d195a80aff99" />
+
+### Feedback gesprek
+
+Tijdens het feedback gesprek heb ik gevraagd om validatie van het mood board, specifiek of het goed aansluit bij de doelgroep en het gebruiksgemak. Berry en het andere team gaven aan dat het mood board goed past bij onze doelgroep: de bewuste kok. Deze doelgroep richt zich op duurzame keuzes en de gekozen kleuren sluiten hier goed bij aan. Berry bevestigde ook dat de typografie een goede keuze is, omdat deze zorgt voor een overzichtelijke en duidelijke weergave van recepten zonder te veel afleiding. Dit draagt bij aan een rustige sfeer, wat belangrijk is bij het volgen van een recept.
+
+Daarnaast hadden wij eerst het idee om een scorebord te maken op basis van behaalde punten door het maken van recepten. Berry gaf aan dat dit waarschijnlijk niet in de API staat, wat klopt en daarom hebben wij dit idee laten vallen.
+
+## Week 3
+
+Deze week heb ik mij niet gericht op de stijl van de app, omdat Louise dit verder oppakt. Mijn focus lag op de registratie- en inlog functionaliteiten van de app, met extra aandacht voor validatie en beveiliging.
+
+Ik heb nagedacht over welke gegevens essentieel zijn voor registratie en inlog. Na overleg ben ik tot de conclusie gekomen dat alleen een volledige naam, e-mail en wachtwoord nodig zijn, en dat we verder geen extra informatie hoeven te verzamelen. Dit doen we omdat we de privacy van de gebruiker willen beschermen en onnodige gegevensverzameling willen vermijden.
+
+Ik begon met het maken van twee eenvoudige pagina’s voor het inloggen en registreren in EJS, met wat styling door middel van CSS. Ik had alleen een probleem bij het maken van de inlogpagina: na het klikken op de button ‘Log in’ gebeurde er niks. Ik had al alle mogelijke oplossingen geprobeerd die Perplexity voorstelde, maar niets werkte. Uiteindelijk heb ik het in de les aan Danny gevraagd. Het bleek dat het niet mogelijk was om opnieuw naar dezelfde pagina te sturen, waardoor de knop nergens naartoe leidde. Na het toevoegen van res.send('Inloggen succesvol!'); werkte het uiteindelijk.
+
+Daarna heb ik XSS (https://jsxss.com/en/index.html) toegevoegd om alle invoervelden te reinigen en te controleren. Dit voorkomt XSS-aanvallen en zorgt ervoor dat de app veilig blijft, wat het vertrouwen van de gebruiker versterkt.
+
+Daarnaast heb ik validator.js (https://github.com/validatorjs/validator.js) gebruikt om e-mailadressen te controleren en wachtwoorden extra te valideren. Voor wachtwoorden heb ik regels ingesteld: minimaal 8 tekens, minstens één hoofdletter en één cijfer. Dit maakt de wachtwoorden sterker en verbetert de algehele beveiliging van de app.
+
+Vervolgens heb ik de registratie gekoppeld aan MongoDB om de gegevens op te slaan en dubbele accounts te voorkomen. Wachtwoorden worden gehasht met bcrypt.js (https://github.com/dcodeIO/bcrypt.js), zodat ze nooit als gewone tekst worden opgeslagen. Bij het inloggen wordt het ingevoerde wachtwoord vergeleken met de gehashte versie in de database om zo veilig in te loggen.
