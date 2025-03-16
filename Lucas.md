@@ -104,7 +104,15 @@ We hebben de schermen verder uitgewerkt in Figma om een beter beeld te krijgen v
 <img width="365" alt="image" src="https://github.com/user-attachments/assets/ee08b594-f60f-489d-9806-cd88ef1473bd" />
 - Deze week heb ik de API dit we gekozen hebben gekoppeld aan onze code. Ik heb met behulp van ChatGPT, gekeken op welke manier ik dit het beste kan doen. Alle end points van onze api heb ik toegevoegd alleen moet ik nog nog kijken naar welke voor ons echt van belang zijn en welke ik weg kan laten, waardoor de website sneller kan laden. <img width="513" alt="image" src="https://github.com/user-attachments/assets/7eba8d82-6775-41bf-8d9c-59354bb18cff" />
 
-- Ik heb geprobeerd de api data te koppelen aan de recepten die te zien zijn op het mainscherm. 
+- Ik heb geprobeerd de api data te koppelen aan de recepten die te zien zijn op het mainscherm. Dit is gelukt met behulp van ChatGPt, aleen ga ik hier zelf code aan aanpassen. de code staat nu als Embedded JavaScript erin, alleen wil ik dit gaan veranderen naar daadwerkelijk javascript code tussen <script> benden in het ejs bestand. 
+<img width="890" alt="image" src="https://github.com/user-attachments/assets/0e8bb1ed-db5d-44fd-8918-9f518dafae07" />
+- Volgende week wil ik mij meer gaan foccussen op de front end van onze app. ik wil graag aan de slag met de verschillende ejs templates en verschillende componenten (buttons, Mascotte?, layout) in onze app stylen. 
+
+Vragen: 
+- wat is het belangrijkste waar we aankomende week op moeten letten?
+- Zijn er taken onder front-end die we nog niet besporken hebben dit wij nog wel moeten uitvoeren?
+
+
 
 
 
