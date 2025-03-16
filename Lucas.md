@@ -102,10 +102,10 @@ We hebben de schermen verder uitgewerkt in Figma om een beter beeld te krijgen v
 
 - Ik ben begin deze week begonnen met het maken van een template voor het mainscherm, op dit scherm kan de gebruiker alle recepten vinden, filteren en zoeken. 
 <img width="365" alt="image" src="https://github.com/user-attachments/assets/ee08b594-f60f-489d-9806-cd88ef1473bd" />
-- Deze week heb ik de API dit we gekozen hebben gekoppeld aan onze code. Ik heb met behulp van ChatGPT, gekeken op welke manier ik dit het beste kan doen. Alle end points van onze api heb ik toegevoegd alleen moet ik nog nog kijken naar welke voor ons echt van belang zijn en welke ik weg kan laten, waardoor de website sneller kan laden. 
+- Deze week heb ik de API dit we gekozen hebben gekoppeld aan onze code. Ik heb met behulp van ChatGPT, gekeken op welke manier ik dit het beste kan doen. Alle end points van onze api heb ik toegevoegd alleen moet ik nog nog kijken naar welke voor ons echt van belang zijn en welke ik weg kan laten, waardoor de website sneller kan laden. <img width="513" alt="image" src="https://github.com/user-attachments/assets/7eba8d82-6775-41bf-8d9c-59354bb18cff" />
+
 - Ik heb geprobeerd de api data te koppelen aan de recepten die te zien zijn op het mainscherm. 
 
-<img width="513" alt="image" src="https://github.com/user-attachments/assets/7eba8d82-6775-41bf-8d9c-59354bb18cff" />
 
 
 
