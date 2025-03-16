@@ -52,6 +52,6 @@ Ik begon met het maken van twee eenvoudige pagina’s voor het inloggen en regis
 
 Daarna heb ik XSS (https://jsxss.com/en/index.html) toegevoegd om alle invoervelden te reinigen en te controleren. Dit voorkomt XSS-aanvallen en zorgt ervoor dat de app veilig blijft, wat het vertrouwen van de gebruiker versterkt.
 
-Daarnaast heb ik validator.js (https://github.com/validatorjs/validator.js) gebruikt om e-mailadressen te controleren en wachtwoorden extra te valideren. Voor wachtwoorden heb ik regels ingesteld: minimaal 8 tekens, minstens één hoofdletter en één cijfer. Dit maakt de wachtwoorden sterker en verbetert de algehele beveiliging van de app.
+Daarnaast heb ik validator.js (https://github.com/validatorjs/validator.js) gebruikt om e-mailadressen en wachtwoorden (of ze wel overeen komen) te controleren en wachtwoorden extra te valideren. Voor wachtwoorden heb ik regels ingesteld: minimaal 8 tekens, minstens één hoofdletter en één cijfer. Dit maakt de wachtwoorden sterker en verbetert de algehele beveiliging van de app.
 
 Vervolgens heb ik de registratie gekoppeld aan MongoDB om de gegevens op te slaan en dubbele accounts te voorkomen. Wachtwoorden worden gehasht met bcrypt.js (https://github.com/dcodeIO/bcrypt.js), zodat ze nooit als gewone tekst worden opgeslagen. Bij het inloggen wordt het ingevoerde wachtwoord vergeleken met de gehashte versie in de database om zo veilig in te loggen.
