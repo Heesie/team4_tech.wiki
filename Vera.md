@@ -49,9 +49,14 @@ Deze week heb ik mij niet gericht op de stijl van de app, omdat Louise dit verde
 Ik heb nagedacht over welke gegevens essentieel zijn voor registratie en inlog. Na overleg ben ik tot de conclusie gekomen dat alleen een volledige naam, e-mail en wachtwoord nodig zijn, en dat we verder geen extra informatie hoeven te verzamelen. Dit doen we omdat we de privacy van de gebruiker willen beschermen en onnodige gegevensverzameling willen vermijden.
 
 Ik begon met het maken van twee eenvoudige pagina’s voor het inloggen en registreren in EJS, met wat styling door middel van CSS. Ik had alleen een probleem bij het maken van de inlogpagina: na het klikken op de button ‘Log in’ gebeurde er niks. Ik had al alle mogelijke oplossingen geprobeerd die Perplexity voorstelde, maar niets werkte. Uiteindelijk heb ik het in de les aan Danny gevraagd. Het bleek dat het niet mogelijk was om opnieuw naar dezelfde pagina te sturen, waardoor de knop nergens naartoe leidde. Na het toevoegen van res.send('Inloggen succesvol!'); werkte het uiteindelijk.
+<img width="1459" alt="Scherm­afbeelding 2025-03-16 om 20 41 00" src="https://github.com/user-attachments/assets/e55d9877-774f-42b3-96da-0802d7689dde" />
+<img width="1460" alt="Scherm­afbeelding 2025-03-16 om 20 40 50" src="https://github.com/user-attachments/assets/c6737d26-139a-4bc9-b141-bbc9a5383184" />
 
 Daarna heb ik XSS (https://jsxss.com/en/index.html) toegevoegd om alle invoervelden te reinigen en te controleren. Dit voorkomt XSS-aanvallen en zorgt ervoor dat de app veilig blijft, wat het vertrouwen van de gebruiker versterkt.
 
 Daarnaast heb ik validator.js (https://github.com/validatorjs/validator.js) gebruikt om e-mailadressen en wachtwoorden (of ze wel overeen komen) te controleren en wachtwoorden extra te valideren. Voor wachtwoorden heb ik regels ingesteld: minimaal 8 tekens, minstens één hoofdletter en één cijfer. Dit maakt de wachtwoorden sterker en verbetert de algehele beveiliging van de app.
+<img width="1894" alt="Scherm­afbeelding 2025-03-16 om 15 27 51" src="https://github.com/user-attachments/assets/4153d413-86ef-4e95-aadf-e1ae22aca656" />
+<img width="1123" alt="Scherm­afbeelding 2025-03-16 om 20 33 01" src="https://github.com/user-attachments/assets/3f9b8df2-a663-47ad-abc3-11b08447bd7b" />
 
 Vervolgens heb ik de registratie gekoppeld aan MongoDB om de gegevens op te slaan en dubbele accounts te voorkomen. Wachtwoorden worden gehasht met bcrypt.js (https://github.com/dcodeIO/bcrypt.js), zodat ze nooit als gewone tekst worden opgeslagen. Bij het inloggen wordt het ingevoerde wachtwoord vergeleken met de gehashte versie in de database om zo veilig in te loggen.
+<img width="908" alt="Scherm­afbeelding 2025-03-16 om 20 40 02" src="https://github.com/user-attachments/assets/a55f0387-e808-4359-832e-d0737b0ac86c" />
