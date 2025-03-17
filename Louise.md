@@ -57,6 +57,8 @@ app.post('/stats', upload.single('uploaded_file'), function (req, res) {
    console.log(req.file, req.body);
 });
 
+<img width="616" alt="Scherm­afbeelding 2025-03-17 om 12 20 03" src="https://github.com/user-attachments/assets/fb93e144-a8db-4960-907a-666ea3a7f72b" />
+
 
 Qua styling heb ik verder gewerkt aan de opmaak van de pagina’s. Op dit moment staan alle stijlen nog in de .ejs bestanden, maar waarschijnlijk gaan we later overstappen naar een apart stylesheet. Ook ben ik begonnen met het maken van de loader en footer van de app. Voor de Recept Finder heb ik een stukje code geschreven waarmee de geselecteerde informatie van de gebruiker wordt opgehaald. In de console-log wordt vervolgens de juiste data weergegeven.
 
