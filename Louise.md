@@ -14,6 +14,8 @@ Week 1
 
 
 Week 2
+
+
 Groeps -> 
 In week 2 hebben we besproken wat we gaan doen met onze GitHub strategie. We hebben overlegd dat iedereen een eigen branche maakt of dat we voor elke nieuw element een nieuwe branche gaan aanmaken. Als we de branches gaan mergen dan sturen we een bericht naar elkaar, zodat het goed gaat verlopen. 
 We hebben voor week 2 ook een planning gemaakt Dit staat in de gezamenlijke product biografie. Er zijn wat schermen geschetst.
@@ -28,4 +30,32 @@ In de les heb ik een functie opgepakt die wij als team moeten gebruiken voor ons
 Bij het maken van de opdrachten ben ik wel te
 gen een paar dingen aangelopen. Json package en ejs was nog niet geïnstalleerd in ons project. Dat heb ik eventjes gedaan. En toen kreeg ik de server aan de praat. Wel deed mijn javascript het niet. Dat komt omdat ik document.queryselector gebruikte. De filter functie had ik gemaakt in een ejs bestand. De javascript code reageerder daar niet goed op met document.queryselector. Dus heb ik de code javascript in het ejs bestand gezet
 <img width="506" alt="Scherm­afbeelding 2025-03-07 om 10 03 46" src="https://github.com/user-attachments/assets/00387180-1dcf-4e1f-874f-2329e2e63b04" />
+
+
+Week 3
+
+In week 3 ben ik begonnen met het verder uitwerken van de API en het ophalen van de belangrijkste gegevens. Ik wilde ervoor zorgen dat de data correct werd weergegeven, maar liep tegen wat problemen aan. Tijdens het testen kreeg ik constant imports te zien in plaats van require, terwijl we dat laatste in de les hebben geleerd. Ik ben benieuwd waarom import wordt voorgesteld.
+
+Vraag aan Berry: Hoezo wordt import gebruikt?
+
+import dotenv from 'dotenv'; // Laad .env variabelen
+dotenv.config();
+import express from 'express';
+import fetch from 'node-fetch';
+
+const app = express();
+Zelfde vraag geldt voor auto-complete – kan dit ook anders?
+
+Daarnaast ben ik bezig geweest met het uploaden van afbeeldingen. Hiervoor heb ik een public/data/uploads/ map aangemaakt en Multer gebruikt om bestanden op te slaan.
+
+const multer = require('multer');
+const upload = multer({ dest: './public/data/uploads/' });
+
+app.post('/stats', upload.single('uploaded_file'), function (req, res) {
+   console.log(req.file, req.body);
+});
+Qua styling heb ik verder gewerkt aan de opmaak van de pagina’s. Op dit moment staan alle stijlen nog in de .ejs bestanden, maar waarschijnlijk gaan we later overstappen naar een apart stylesheet. Ook ben ik begonnen met het maken van de loader en footer van de app.
+
+Voor de Recept Finder heb ik een stukje code geschreven waarmee de geselecteerde informatie van de gebruiker wordt opgehaald. In de console-log wordt vervolgens de juiste data weergegeven.
+
 
