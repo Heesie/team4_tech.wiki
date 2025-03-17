@@ -33,10 +33,12 @@ gen een paar dingen aangelopen. Json package en ejs was nog niet geïnstalleerd 
 
 
 Week 3
+<img width="616" alt="Scherm­afbeelding 2025-03-17 om 12 20 03" src="https://github.com/user-attachments/assets/2520d70f-28c7-48cf-a36b-a8e52620b645" />
 
 In week 3 ben ik begonnen met het verder uitwerken van de API en het ophalen van de belangrijkste gegevens. Ik wilde ervoor zorgen dat de data correct werd weergegeven, maar liep tegen wat problemen aan. Tijdens het testen kreeg ik constant imports te zien in plaats van require, terwijl we dat laatste in de les hebben geleerd. Ik ben benieuwd waarom import wordt voorgesteld.
 
 Vraag aan Berry: Hoezo wordt import gebruikt?
+
 
 import dotenv from 'dotenv'; // Laad .env variabelen
 dotenv.config();
@@ -54,8 +56,8 @@ const upload = multer({ dest: './public/data/uploads/' });
 app.post('/stats', upload.single('uploaded_file'), function (req, res) {
    console.log(req.file, req.body);
 });
-Qua styling heb ik verder gewerkt aan de opmaak van de pagina’s. Op dit moment staan alle stijlen nog in de .ejs bestanden, maar waarschijnlijk gaan we later overstappen naar een apart stylesheet. Ook ben ik begonnen met het maken van de loader en footer van de app.
 
-Voor de Recept Finder heb ik een stukje code geschreven waarmee de geselecteerde informatie van de gebruiker wordt opgehaald. In de console-log wordt vervolgens de juiste data weergegeven.
+
+Qua styling heb ik verder gewerkt aan de opmaak van de pagina’s. Op dit moment staan alle stijlen nog in de .ejs bestanden, maar waarschijnlijk gaan we later overstappen naar een apart stylesheet. Ook ben ik begonnen met het maken van de loader en footer van de app. Voor de Recept Finder heb ik een stukje code geschreven waarmee de geselecteerde informatie van de gebruiker wordt opgehaald. In de console-log wordt vervolgens de juiste data weergegeven.
 
 
