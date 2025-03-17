@@ -1,4 +1,4 @@
-## Week 1
+## Week 3
 
 Maandag hebben we ons groepje gevormd en hebben we gebrainstormd over het concept voor ons project. Samen hebben we nagedacht en onderzoek gedaan over wat voor API’s we het beste kunnen gaan toepassen.
 Ook individueel hebben we nagedacht over een concept voor ons project. Ik kwam met dit concept. Uiteindelijk zijn we voor een ander concept gegaan, want daar konden we betere API’s voor vinden.
@@ -17,7 +17,7 @@ We zijn voor de recepten app gegaan. De gehele omschrijving staat in de productb
 
 In de lessen heb ik zelfstandig gewerkt aan de opdracht van het maken en het werkend krijgen van het aanmeldformulier. Op donderdag heb ik Berry even om hulp gevraagd, omdat ik daarmee vastliep. Berry heeft mij weer goed op weggeholpen en nu kan ik weer verder. Ik heb hier van geleerd dat ik niet moet aarzelen en gewoon om hulp moet vragen als ik vastloop.
 
-## Week 2
+## Week 4
 
 Tijdens deze week heb ik mij beziggehouden met verschillende onderdelen van het project. Als eerste heb ik in de les op maandag gewerkt aan het begrijpen en het toepassen van een loading state, die belangrijk is voor het verbeteren van de gebruikerservaring wanneer de data wordt geladen. Ik probeerde de loader in beeld te krijgen, maar dat lukte niet. Ik heb het eerst zelf geprobeerd op te lossen, maar uiteindelijk heb ik hulp aan Berry gevraagd en hij ontdekte dat er een hoofdletter ontbrak in ‘classList’. Dit liet mij inzien hoe belangrijk het is om op details te letten.
 
@@ -42,7 +42,7 @@ Tijdens het feedback gesprek heb ik gevraagd om validatie van het mood board, sp
 
 Daarnaast hadden wij eerst het idee om een scorebord te maken op basis van behaalde punten door het maken van recepten. Berry gaf aan dat dit waarschijnlijk niet in de API staat, wat klopt en daarom hebben wij dit idee laten vallen.
 
-## Week 3
+## Week 5
 
 Deze week heb ik mij niet gericht op de stijl van de app, omdat Louise dit verder oppakt. Mijn focus lag op de registratie- en inlog functionaliteiten van de app, met extra aandacht voor validatie en beveiliging.
 
