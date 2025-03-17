@@ -107,6 +107,7 @@ We hebben de schermen verder uitgewerkt in Figma om een beter beeld te krijgen v
 - Ik heb geprobeerd de api data te koppelen aan de recepten die te zien zijn op het mainscherm. Dit is gelukt met behulp van ChatGPt, aleen ga ik hier zelf code aan aanpassen. de code staat nu als Embedded JavaScript erin, alleen wil ik dit gaan veranderen naar daadwerkelijk javascript code tussen <script> benden in het ejs bestand. 
 <img width="890" alt="image" src="https://github.com/user-attachments/assets/0e8bb1ed-db5d-44fd-8918-9f518dafae07" />
 - Volgende week wil ik mij meer gaan foccussen op de front end van onze app. ik wil graag aan de slag met de verschillende ejs templates en verschillende componenten (buttons, Mascotte?, layout) in onze app stylen. 
+- persoonlijk vind ik dat ik deze week te weining tijd heb besteed aan dit vak. Volgende week ga ik een grote inhaalslag maken.
 
 Vragen: 
 - wat is het belangrijkste waar we aankomende week op moeten letten?
