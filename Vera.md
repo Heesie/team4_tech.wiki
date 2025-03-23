@@ -40,8 +40,6 @@ De schermen hebben wij als groep uitgewerkt in Figma om een overzicht te krijgen
 
 Tijdens het feedback gesprek heb ik gevraagd om validatie van het mood board, specifiek of het goed aansluit bij de doelgroep en het gebruiksgemak. Berry en het andere team gaven aan dat het mood board goed past bij onze doelgroep: de bewuste kok. Deze doelgroep richt zich op duurzame keuzes en de gekozen kleuren sluiten hier goed bij aan. Berry bevestigde ook dat de typografie een goede keuze is, omdat deze zorgt voor een overzichtelijke en duidelijke weergave van recepten zonder te veel afleiding. Dit draagt bij aan een rustige sfeer, wat belangrijk is bij het volgen van een recept.
 
-Daarnaast hadden wij eerst het idee om een scorebord te maken op basis van behaalde punten door het maken van recepten. Berry gaf aan dat dit waarschijnlijk niet in de API staat, wat klopt en daarom hebben wij dit idee laten vallen.
-
 ## Week 5
 
 Deze week heb ik mij niet gericht op de stijl van de app, omdat Louise dit verder oppakt. Mijn focus lag op de registratie- en inlog functionaliteiten van de app, met extra aandacht voor validatie en beveiliging.
