@@ -345,8 +345,6 @@ iënten in hun koelkast hebben liggen en die daar graag een recept van willen ma
 ## Mood board
 ![Mood board Project Tech - Moodboard](https://github.com/user-attachments/assets/bd1db6f2-21f6-4d15-8768-fdfbb9970e49)
 
-# Week 2
-
 
 # Week 3:
 
