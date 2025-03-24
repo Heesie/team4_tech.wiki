@@ -47,14 +47,52 @@ Deze week heb ik mij niet gericht op de stijl van de app, omdat Louise dit verde
 Ik heb nagedacht over welke gegevens essentieel zijn voor registratie en inlog. Na overleg ben ik tot de conclusie gekomen dat alleen een volledige naam, e-mail en wachtwoord nodig zijn, en dat we verder geen extra informatie hoeven te verzamelen. Dit doen we omdat we de privacy van de gebruiker willen beschermen en onnodige gegevensverzameling willen vermijden.
 
 Ik begon met het maken van twee eenvoudige pagina’s voor het inloggen en registreren in EJS, met wat styling door middel van CSS. Ik had alleen een probleem bij het maken van de inlogpagina: na het klikken op de button ‘Log in’ gebeurde er niks. Ik had al alle mogelijke oplossingen geprobeerd die Perplexity voorstelde, maar niets werkte. Uiteindelijk heb ik het in de les aan Danny gevraagd. Het bleek dat het niet mogelijk was om opnieuw naar dezelfde pagina te sturen, waardoor de knop nergens naartoe leidde. Na het toevoegen van res.send('Inloggen succesvol!'); werkte het uiteindelijk.
+
 <img width="1459" alt="Scherm­afbeelding 2025-03-16 om 20 41 00" src="https://github.com/user-attachments/assets/e55d9877-774f-42b3-96da-0802d7689dde" />
 <img width="1460" alt="Scherm­afbeelding 2025-03-16 om 20 40 50" src="https://github.com/user-attachments/assets/c6737d26-139a-4bc9-b141-bbc9a5383184" />
 
 Daarna heb ik XSS (https://jsxss.com/en/index.html) toegevoegd om alle invoervelden te reinigen en te controleren. Dit voorkomt XSS-aanvallen en zorgt ervoor dat de app veilig blijft, wat het vertrouwen van de gebruiker versterkt.
 
 Daarnaast heb ik validator.js (https://github.com/validatorjs/validator.js) gebruikt om e-mailadressen en wachtwoorden (of ze wel overeen komen) te controleren en wachtwoorden extra te valideren. Voor wachtwoorden heb ik regels ingesteld: minimaal 8 tekens, minstens één hoofdletter en één cijfer. Dit maakt de wachtwoorden sterker en verbetert de algehele beveiliging van de app.
+
 <img width="1894" alt="Scherm­afbeelding 2025-03-16 om 15 27 51" src="https://github.com/user-attachments/assets/4153d413-86ef-4e95-aadf-e1ae22aca656" />
 <img width="1123" alt="Scherm­afbeelding 2025-03-16 om 20 33 01" src="https://github.com/user-attachments/assets/3f9b8df2-a663-47ad-abc3-11b08447bd7b" />
 
 Vervolgens heb ik de registratie gekoppeld aan MongoDB om de gegevens op te slaan en dubbele accounts te voorkomen. Wachtwoorden worden gehasht met bcrypt.js (https://github.com/dcodeIO/bcrypt.js), zodat ze nooit als gewone tekst worden opgeslagen. Bij het inloggen wordt het ingevoerde wachtwoord vergeleken met de gehashte versie in de database om zo veilig in te loggen.
+
 <img width="908" alt="Scherm­afbeelding 2025-03-16 om 20 40 02" src="https://github.com/user-attachments/assets/a55f0387-e808-4359-832e-d0737b0ac86c" />
+
+### Feedback gesprek
+
+Tijdens het feedback gesprek heb ik gevraagd hoe ik de gebruikerservaring bij het registreren en inloggen kon verbeteren. Een idee was om een knop toe te voegen waarmee de gebruiker een willekeurige gebruikersnaam kan genereren. Zo hoeft de gebruiker niet meer zijn/haar volledige naam in te vullen, want Berry wees erop dat het vragen van een volledige naam privacygevoelig kan zijn. Nog een tip was om bovenaan de pagina de foutmelding(en) weer te geven, zodat de gebruiker meteen ziet wat er misgaat. En in plaats van twee keer om het wachtwoord te vragen, zou ik een oog-icoontje kunnen toevoegen waarmee de gebruiker het wachtwoord kan inzien wanneer dat nodig is.
+
+## Week 6
+
+Deze week heb ik mij gericht op het verwerken van de feedback die ik heb gekregen over het verbeteren van de gebruikerservaring bij het registreren en inloggen, samen met het gebruiken van sessies in de app.
+
+Tijdens het testen van het registratieformulier viel mij op dat bij een ongeldig wachtwoord de gebruikersnaam en het e-mailadres werden verwijderd. Het idee om dit aan te passen kwam dus niet vanuit het feedback gesprek, maar iets wat ik zelf hinderlijk vond. Daarom heb ik ervoor gezorgd dat deze gegevens behouden blijven bij foutmeldingen, zodat gebruikers niet alles opnieuw hoeven in te vullen. Ik heb de tip om bovenaan de pagina de foutmelding(en) weer te geven hierin verwerkt.
+
+<img width="1215" alt="Scherm%C2%ADafbeelding%202025-03-23%20om%2018 42 55" src="https://github.com/user-attachments/assets/deda9142-1e5c-4056-b260-95a66cca94eb" />
+
+Daarna ben ik verder gegaan met de functie om een willekeurige gebruikersnaam te genereren. De gebruiker kan nu een willekeurige gebruikersnaam laten genereren door op de knop te klikken. Alleen moet ik dit nog verbeteren door de gebruikersnaam op de server te genereren in plaats van client-side (met JavaScript in de browser) want ik las https://goeiezaak.com/blog/vergelijking-van-server-side-tagging-met-andere-taggingmethoden/ dat dit beter zou moeten zijn. Ik snap de reden nog niet helemaal, dus dit zou ik in het feedback gesprek even aan Berry moeten vragen. Ik zou later deze functie nog willen uitbreiden met het genereren van unieke gebruikersnamen door deze package te gebruiken: https://www.npmjs.com/package/unique-username-generator.
+
+<img width="424" alt="Scherm%C2%ADafbeelding%202025-03-23%20om%2018 44 05" src="https://github.com/user-attachments/assets/91f5a687-00c1-4639-bd36-01c5fbda28e5" />
+<img width="1122" alt="Scherm%C2%ADafbeelding%202025-03-19%20om%2019 42 47" src="https://github.com/user-attachments/assets/3e56917c-66a7-4d41-9a47-fb38ae83aaae" />
+
+Voor nu laat ik het even hierbij voor het verbeteren van de gebruikerservaring bij het registreren en inloggen. De tip om een oog-icoontje toe te voegen waarmee de gebruiker het wachtwoord kan inzien, laat ik voor nu ook even voor wat het is en als ik later tijd over heb, pak ik dit op.
+
+Het gebruik van sessies https://expressjs.com/en/resources/middleware/session.html in de app is mij gelukt. De informatie over de sessies krijg ik in de console.log. Hieronder staat een voorbeeld van de sessie van de gebruiker ‘user850’. Er staat dat de gebruiker ‘user850’ succesvol is ingelogd en dat de gegevens ‘userId’, ‘username’ en ‘email’ zijn opgeslagen in de sessie.
+
+<img width="955" alt="Scherm%C2%ADafbeelding%202025-03-23%20om%2019 21 05" src="https://github.com/user-attachments/assets/25b8afd1-80c1-4b10-8e08-dfa9a1dd0dac" />
+
+De vervaldatum heb ik toegevoegd doormiddel van cookie. In de cookie staat ‘httpOnly: true’ zorgt ervoor dat de sessie cookie alleen toegankelijk is via HTTP(S) requests en niet via JavaScript in de browser. ‘secure: process.env.NODE_ENV === 'production'’ zorgt ervoor dat de sessie cookie alleen via HTTPS kan worden verstuurd, en alleen als de applicatie in productie draait. ‘maxAge: 1000 * 60 * 60 * 24’ stelt de vervaldatum van de sessie cookie in wat betekent dat de sessie een vervaldatum heeft van 24 uur en daarna moet de gebruiker opnieuw inloggen.
+
+<img width="807" alt="Scherm%C2%ADafbeelding%202025-03-23%20om%2019 27 32" src="https://github.com/user-attachments/assets/d8452138-6bf6-4d83-a733-78950d84403a" />
+
+Ik heb de account pagina toegevoegd en hierin kan de gebruiker zijn/haar gebruikersnaam en e-mailadres zien. Deze gegevens heb ik op de pagina kunnen plaatsen doormiddel van de sessie waarin de gegevens zijn opgeslagen. Onderaan de pagina kan de gebruiker op ‘Log out’ klikken en dan wordt de sessie beëindigd.
+
+<img width="975" alt="Scherm%C2%ADafbeelding%202025-03-23%20om%2019 43 42" src="https://github.com/user-attachments/assets/c5b54529-7341-436f-9d23-8585b1e8cac1" />
+
+Als de gebruiker nog niet is ingelogd kan hij/zij ook niet op de account pagina komen. Dit heb ik gedaan met de functie authMiddleware. In eerste instantie werkte dit niet zoals verwacht, omdat ook niet-ingelogde gebruikers toegang hadden tot de account pagina. Na onderzoek ontdekte ik dat elke bezoeker automatisch een sessie krijgt, ook als hij/zij niet is ingelogd. Daarom moest ik dus ook ‘!req.session.userId’ toevoegen. Door deze extra controle toe te voegen, zorgde ik ervoor dat alleen ingelogde gebruikers de account pagina kunnen bezoeken.
+
+<img width="814" alt="Scherm%C2%ADafbeelding%202025-03-23%20om%2019 48 48" src="https://github.com/user-attachments/assets/bca45fcf-8528-4fb0-ab72-77c6250c4802" />
