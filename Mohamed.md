@@ -116,10 +116,26 @@ Ik heb daarna een begin gemaakt met de website en de server.js gekoppeld. Daarbi
 
 ## Week 3
 
-Ik heb de mongoDB database aangemaakt en gekoppeld aan de server. Ik had ook als taak om de API te koppelen, maar Lucas lukte dat eerder. Alleen bleek dus dat het beter is om API database in mongoDB in te zetten en dat heb ik d.m.v MongoDB Compass gedaan door de API in een JSON bestand te zetten en over te zetten naar Mongo. Nu moet ik alleen nog de API van mongo koppelen met de server.
+Ik heb de mongoDB database aangemaakt en gekoppeld aan de server. Ik had ook als taak om de API te koppelen, maar Lucas lukte dat eerder. Alleen bleek dus dat het beter is om API database in mongoDB in te zetten en dat heb ik d.m.v MongoDB Compass gedaan door de API in een JSON bestand te zetten en over te zetten naar Mongo. Nu moet ik alleen nog de API van mongo koppelen met de server. edit- het is niet per se beter om een API extern te linken of in mongodb te zetten, maar laadt wel sneller.
 
 De data wil ik nog goed structuren aka datamodelling. 
 
 ![image](https://github.com/user-attachments/assets/6d2cf55a-5b21-49c7-8801-fd618d7fe71d)
+
+Verder heb ik de data kunnen structureren en krijgt elk recept een unieke id in mongodb
+
+<img width="1408" alt="database" src="https://github.com/user-attachments/assets/53a363fa-618c-405f-81bf-b0ac0f036715" />
+
+## WEEK 4
+
+Als opdracht heb ik de zoekfunctie koppelen met de database van Mongodb
+Hier heb ik lang meem moeten worstelen en ik liep wel vaak vast met de code. Achteraf had ik wel wat dingen goed maar de code was niet helemaal goed. Na een vragenuurtje met Berry is het eindelijk wel gelukt.
+<img width="1256" alt="zoekfunctie" src="https://github.com/user-attachments/assets/3aa211bc-2665-49af-a3a2-17b0b187cb49" />
+
+
+## WEEK 5
+
+
+
 
 
