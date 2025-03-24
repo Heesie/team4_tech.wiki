@@ -65,4 +65,35 @@ app.post('/stats', upload.single('uploaded_file'), function (req, res) {
 
 Qua styling heb ik verder gewerkt aan de opmaak van de pagina’s. Op dit moment staan alle stijlen nog in de .ejs bestanden, maar waarschijnlijk gaan we later overstappen naar een apart stylesheet. Ook ben ik begonnen met het maken van de loader en footer van de app. Voor de Recept Finder heb ik een stukje code geschreven waarmee de geselecteerde informatie van de gebruiker wordt opgehaald. In de console-log wordt vervolgens de juiste data weergegeven.
 
+Week 4
+In week 4 ben ik verder gegaan met het vormgeven van de frontend van mijn project. Ik heb verschillende animaties toegevoegd voor de visuele vormgeving van de website. Zo heb ik een tomaat rustig laten stuiteren als een introductieelement. De tomaat komt kort in beeld en stelt zich voor met een welkom. Daarnaast heb ik een prullenbak die trilt voor een melding. Dit komt voort uit een functie waarbij je ingrediënten die je wilt weggooien kunt gebruiken voor recepten. (update : de animatie gebruik ik niet meer voor de website)
+
+De animatie voor de tomaat heb ik gecreëerd met de onderstaande CSS:
+<img width="629" alt="Scherm­afbeelding 2025-03-24 om 13 24 50" src="https://github.com/user-attachments/assets/c77ad24e-b944-4c5c-9e56-71e6ce8e436d" />
+<img width="211" alt="Scherm­afbeelding 2025-03-24 om 13 25 02" src="https://github.com/user-attachments/assets/71c76182-619d-455a-8403-ed33ae31c857" />
+
+<img width="281" alt="Scherm­afbeelding 2025-03-24 om 13 25 14" src="https://github.com/user-attachments/assets/90fcacaf-27f8-451f-b71a-d7045ecd0899" />
+<img width="287" alt="Scherm­afbeelding 2025-03-24 om 13 25 44" src="https://github.com/user-attachments/assets/7993a05a-311d-4236-bfdc-7753231d8429" />
+
+
+Daarnaast heb ik de ingrediënten wat vormgegeven door een like-functie toe te voegen. Als je op het hartje klikt, wordt de schaal van het hartje groter. De beschrijving van het recept heb ik ingekort, zodat er nu slechts drie regels tekst worden weergegeven. Dit doe je met de CSS regel webkit-line-clamp: 3;, die ik ook kan aanpassen naar andere aantallen regels.
+
+<img width="614" alt="Scherm­afbeelding 2025-03-24 om 13 26 34" src="https://github.com/user-attachments/assets/43d3a7ed-858a-49a5-a470-ff64ac177e6d" />
+<img width="382" alt="Scherm­afbeelding 2025-03-24 om 13 27 10" src="https://github.com/user-attachments/assets/0156ba65-5a89-4725-95f3-c34fb5f61b4f" />
+
+
+Ook heb ik een notificatie toegevoegd voor de like-functie. Wanneer je een recept liket, wordt een melding weergegeven dat het recept is toegevoegd aan je gelikede items. Dit heb ik gerealiseerd met de onderstaande JavaScript code:
+
+<img width="633" alt="Scherm­afbeelding 2025-03-24 om 13 27 30" src="https://github.com/user-attachments/assets/687ce2b8-0e14-4ac8-9d66-acd52c4419d5" />
+
+Verder heb ik logo’s ontworpen voor zowel desktop- als mobiele weergave. Afhankelijk van de schermgrootte wordt het juiste logo weergegeven, door gebruik te maken van responsieve technieken. 
+<img width="772" alt="Scherm­afbeelding 2025-03-24 om 13 28 39" src="https://github.com/user-attachments/assets/f7d7d65d-674e-41bb-8b4a-d785eee43068" />
+
+<img width="431" alt="Scherm­afbeelding 2025-03-24 om 13 29 15" src="https://github.com/user-attachments/assets/7d27b023-5b86-4f77-a220-40df7dd98ce3" />
+
+Ik heb ook een nieuwe beginpagina gemaakt en deze responsive gemaakt met behulp van de @media query. Hierbij heb ik enkele afbeeldingen toegevoegd om de pagina visueel aantrekkelijker te maken.
+
+In de komende week ga ik verder met het vormgeven van de pagina’s.
+<img width="1436" alt="Scherm­afbeelding 2025-03-24 om 13 30 24" src="https://github.com/user-attachments/assets/9a0e521a-4fbe-4427-8d77-2768e64bac07" />
+
 
