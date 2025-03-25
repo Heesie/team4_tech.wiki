@@ -113,6 +113,8 @@ Vragen:
 - wat is het belangrijkste waar we aankomende week op moeten letten?
 - Zijn er taken onder front-end die we nog niet besporken hebben dit wij nog wel moeten uitvoeren?
 
+# Week 4
+
 
 
 
