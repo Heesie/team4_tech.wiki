@@ -117,8 +117,7 @@ Vragen:
 
 - Deze week heb ik de filteropties een mooiere opmaak gegeven. Ook heb ik deze werkend gemaakt. Hiervoor ben ik eerst gaa nkijken naar hoe de data van de recepten in de Mongo Database werden aangegeven. Vervolgens heb ik hierop de filteropties aangepast op bruikbare functies. Ook heb ik ervoor gezorgd dat de gebruiker kan zien welke filter er geselecteerd is. 
 
-<img width="365" alt="image" src="https://github.com/user-attachments/assets/5f2ee0b7-aa94-4565-b4b2-f065eaa150e6" />
-
+<img width="365" alt="image" src="https://github.com/user-attachments/assets/5db78f09-4997-4f60-b5a8-b774a9923266" />
 <img width="365" alt="image" src="https://github.com/user-attachments/assets/c8a90b67-e273-4df2-8deb-ff9fd7ce371c" />
 
 
