@@ -120,6 +120,9 @@ Vragen:
 <img width="365" alt="image" src="https://github.com/user-attachments/assets/5db78f09-4997-4f60-b5a8-b774a9923266" />
 <img width="365" alt="image" src="https://github.com/user-attachments/assets/c8a90b67-e273-4df2-8deb-ff9fd7ce371c" />
 
+- de opmaak voor het geselecteerde filters deel ga ik nog maken.
+
+
 
 
 
