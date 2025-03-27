@@ -122,6 +122,10 @@ Vragen:
 
 - de opmaak voor het geselecteerde filters deel ga ik nog maken.
 
+![image](https://github.com/user-attachments/assets/b8091372-4380-4d97-9f33-dab41f4f0b3f)
+
+
+
 
 
 
