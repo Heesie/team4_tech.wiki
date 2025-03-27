@@ -374,3 +374,130 @@ Plan van aanpak
 
 # Week 6:
 
+
+# Week 7
+
+Op donderdag hebben we met groepen teams een eerste test gedaan met de prototype. Hier kwam uit dat er nog wat verbeteringen 
+doorgevoerd moeten worden bij de filteropties, account aanmaken en wat opmaak details. Hieronder zie je ons Testplan voor de les.
+
+
+Testplan
+
+Tester 1 Team 2
+
+Navigeren door de website
+
+Opdrachten: 
+
+Vraag 1: Kan je een recept aan je favorieten toevoegen?
+Antwoord: ja, dat kon ze door middel van het hartje. Notificatie vond ze nice. 
+
+Vraag 2: Kan je een recept opzoeken?
+Antwoord: Ja, de tester kon een recept zoeken. Ze zocht een pasta recept. 
+
+vraag 3: Kan je naar een bepaald recept toe filteren?
+Antwoord: Ja, de tester kon filteren. Ze wilde een pasta met kaas. Toen kreeg ze de recepten met kaas te zien.
+
+Vraag 4: Je wilt een account aanmaken, hoe doe je dit?
+Antwoord: Account aanmaken lukt wel. De gebruiker maakt nu een account aan. Ze stoorde zich aan het feit dat er eisen waren voor het wachtwoord. 
+
+Note - Bovenaan bij het account maken de eisen weergeven van 8 tekens of hoofdlettergevoelig
+
+
+Opmaak:
+
+Vraag 1: Wat vind je van de vormgeving?
+Antwoord: Vormgeving ziet er goed uit. Simpel en eenvoudig. Leuk dat we gebruik maken van plaatjes. 
+
+Note - Filter bij eerste pagina. Alle afbeeldingen van de recepten moeten er wel hetzelfde uitzien.
+
+Vraag 2: Is het duidelijk waar je op kan klikken/drukken?
+Antwoord: Ja, het is duidelijk en consistent. Helder qua kleur. 
+
+Vraag 3: Als je de app opent, wat valt je als eerste op?
+Antwoord: Het plaatje valt het eerst op. 
+
+
+
+
+
+
+
+
+
+Feedback vragen:
+
+Vraag 1: Is er iets wat je zelf zou veranderen aan onze app?
+Antwoord: filter toevoegen op homepage. 
+
+Vraag 2: Zijn er dingen waar je tegenaan bent gelopen in onze app?
+Antwoord: zijn er dingen waar je tegenaan bent gelopen in de app,.all recipes knop moet anders.
+
+Vraag 3: missen jullie iets op 
+Antwoord: niks
+
+Vraag 4: Zou je liever een pop-up krijgen zodra je een recept liked dat je moet inloggen om te matchen, of zou je liever willen dat dit pas tevoorschijn komt zodra je weg wilt gaan uit de app?
+Antwoord: ja dus account aanmaken is daarvoor belangrijk. Omdat je met een andere gebruiker wil kunnen matchen. Tester geeft aan dat we wel een pop-up moeten hebben voor als je een gerecht wil liken.  
+
+
+Vraag 5: Mist er iets op de cars van de gerechten? main pagina 
+antwoord. Ja, misschien de tijd of voor hoeveel personen. Handig voor gebruikers om te weten.
+
+
+
+Tester 2 Team 1
+
+Navigeren door de website
+
+Opdrachten: 
+
+Vraag 1: Kan je een recept aan je favorieten toevoegen?
+Antwoord: ja uitroepteken bij pop-up klopt niet. ondertekst Or find here random recipes
+zoekbalk tekst. klopt niet.
+
+Vraag 2: Kan je een recept opzoeken?
+Antwoord: Ja, autocorrect zou fijn zijn als je het verkeerd spelt.
+
+vraag 3: Kan je naar een bepaald recept toe filteren?
+Antwoord: filterwoord mag duidelijker. Ja
+
+Vraag 4: Je wilt een account aanmaken, hoe doe je dit?
+Antwoord: De eisen mogen duidelijker na de eerste poging van wachtwoord maken.
+
+
+
+
+
+Opmaak:
+
+Vraag 1: Wat vind je van de vormgeving?
+Antwoord: opmaak bovenaan de pagina mag leuker. De margin kan verbeteren. Hierarchie kan verbeterd worden. De kleuren zijn leuk, de shadows zijn fijn.
+
+
+Vraag 2: Is het duidelijk waar je op kan klikken/drukken?
+Antwoord: De filter optie mag duidelijker. De dropdown bij de filter komt verrassend. Zou anders kunnen.
+
+Vraag 3: Als je de app opent, wat valt je als eerste op?
+Antwoord: De illustratie valt op. De inconsistentie bij de balkjes vallen op bij all recipes en zoekveld.
+
+
+
+Feedback vragen:
+
+Vraag 1: Is er iets wat je zelf zou veranderen aan onze app?
+Antwoord: misschien een optie met vegetarisch.
+ 
+Vraag 2: Zijn er dingen waar je tegenaan bent gelopen in onze app?
+Antwoord: De taco bij het dropdown menu was gek. De filter dropdown was onverwachts
+
+Vraag 3: Missen jullie iets?
+Antwoord: 
+
+Vraag 4: Zou je liever een pop-up krijgen zodra je een recept liked dat je moet inloggen om te matchen, of zou je liever willen dat dit pas tevoorschijn komt zodra je weg wilt gaan uit de app?
+Antwoord: Dat als je op je favorieten klikt dat je eerst moet inloggen.
+
+
+Vraag 5: Mist er iets op de cards van de gerechten? main pagina 
+
+
+
