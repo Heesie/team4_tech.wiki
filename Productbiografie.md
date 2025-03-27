@@ -2,7 +2,7 @@ Welcome to the team4_tech wiki!
 
 # Week 1:
 
-# Fase 1 Orienteren: 
+# Fase 1 Oriënteren en begrijpen : 
 
 
 **Gebruikersbelangen** 
@@ -499,5 +499,17 @@ Antwoord: Dat als je op je favorieten klikt dat je eerst moet inloggen.
 Vraag 5: Mist er iets op de cards van de gerechten op de main pagina?
 Antwoord: Nee.
 
+Oriënteren en begrijpen 
 
+Vakkundig en onderzoekend ontwerpen
+
+Georganiseerd en professioneel ontwerpen
+
+Samen ontwerpen
+
+Prototypen uitwerken
+
+Verbeelden en conceptualiseren
+
+Evalueren 
 
