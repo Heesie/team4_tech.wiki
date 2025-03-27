@@ -348,6 +348,15 @@ iënten in hun koelkast hebben liggen en die daar graag een recept van willen ma
 
 # Week 3:
 
+Planning:
+
+- Gebruiker inloggen maken
+- API werkend maken in de website
+- de styling van de startpagina en mainscherm
+- 
+- 
+- 
+
 # Week 4:
 
 # Week 5:
