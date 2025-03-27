@@ -130,6 +130,10 @@ Vragen:
 - 
 <img width="676" alt="image" src="https://github.com/user-attachments/assets/2a6e7c9f-90e5-4f0b-bb4a-5d82c1cc4664" />
 
+- 
+![image](https://github.com/user-attachments/assets/1998b9d8-8b33-4ef0-8f86-c52e452dbb23)
+
+
 
 
 
