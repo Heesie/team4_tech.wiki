@@ -140,6 +140,13 @@ Dit zijn o.a. ESlint, stylelint, editorconfig, cleancss
 
 <img width="489" alt="codelint" src="https://github.com/user-attachments/assets/11787a6c-afa1-4394-8b93-208c2cb8903b" />
 
+## WEEK 5
+
+Deze week wil ik de route maken naar de receptpagina vanuit de mainscherm.
+
+hier heb ik een begin gemaakt maar het lukt nog niet echt.
+
+![image](https://github.com/user-attachments/assets/2466d420-2d9f-46b7-8f63-ae3b338f240d)
 
 
 
