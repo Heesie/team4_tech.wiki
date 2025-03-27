@@ -127,6 +127,10 @@ Vragen:
 - 
 ![image](https://github.com/user-attachments/assets/e3a6d96f-6ee6-48b6-9d34-6431f4462b73)
 
+- 
+<img width="676" alt="image" src="https://github.com/user-attachments/assets/2a6e7c9f-90e5-4f0b-bb4a-5d82c1cc4664" />
+
+
 
 
 
