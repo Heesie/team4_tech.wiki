@@ -381,7 +381,7 @@ Op donderdag hebben we met groepen teams een eerste test gedaan met de prototype
 doorgevoerd moeten worden bij de filteropties, account aanmaken en wat opmaak details. Hieronder zie je ons Testplan voor de les.
 
 
-Testplan
+###Testplan
 
 Tester 1 Team 2
 
@@ -444,8 +444,7 @@ Vraag 5: Mist er iets op de cars van de gerechten? main pagina
 antwoord. Ja, misschien de tijd of voor hoeveel personen. Handig voor gebruikers om te weten.
 
 
-
-Tester 2 Team 1
+###Tester 2 Team 1
 
 Navigeren door de website
 
