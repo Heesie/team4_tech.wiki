@@ -491,13 +491,14 @@ Vraag 2: Zijn er dingen waar je tegenaan bent gelopen in onze app?
 Antwoord: De taco bij het dropdown menu was gek. De filter dropdown was onverwachts
 
 Vraag 3: Missen jullie iets?
-Antwoord: 
+Antwoord: Nee, ik heb er verder niks aan toe te voegen.
 
 Vraag 4: Zou je liever een pop-up krijgen zodra je een recept liked dat je moet inloggen om te matchen, of zou je liever willen dat dit pas tevoorschijn komt zodra je weg wilt gaan uit de app?
 Antwoord: Dat als je op je favorieten klikt dat je eerst moet inloggen.
 
 
-Vraag 5: Mist er iets op de cards van de gerechten? main pagina 
+Vraag 5: Mist er iets op de cards van de gerechten op de main pagina?
+Antwoord: Nee.
 
 
 
