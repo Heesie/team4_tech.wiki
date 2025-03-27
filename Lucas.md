@@ -124,6 +124,10 @@ Vragen:
 
 ![image](https://github.com/user-attachments/assets/b8091372-4380-4d97-9f33-dab41f4f0b3f)
 
+- 
+![image](https://github.com/user-attachments/assets/e3a6d96f-6ee6-48b6-9d34-6431f4462b73)
+
+
 
 
 
