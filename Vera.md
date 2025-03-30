@@ -74,7 +74,7 @@ Tijdens het testen van het registratieformulier viel mij op dat bij een ongeldig
 
 <img width="1215" alt="Scherm%C2%ADafbeelding%202025-03-23%20om%2018 42 55" src="https://github.com/user-attachments/assets/deda9142-1e5c-4056-b260-95a66cca94eb" />
 
-Daarna ben ik verder gegaan met de functie om een willekeurige gebruikersnaam te genereren. De gebruiker kan nu een willekeurige gebruikersnaam laten genereren door op de knop te klikken. Alleen moet ik dit nog verbeteren door de gebruikersnaam op de server te genereren in plaats van client-side (met JavaScript in de browser) want ik las https://goeiezaak.com/blog/vergelijking-van-server-side-tagging-met-andere-taggingmethoden/ dat dit beter zou moeten zijn. Ik snap de reden nog niet helemaal, dus dit zou ik in het feedback gesprek even aan Berry moeten vragen. Ik zou later deze functie nog willen uitbreiden met het genereren van unieke gebruikersnamen door deze package te gebruiken: https://www.npmjs.com/package/unique-username-generator.
+Daarna ben ik verder gegaan met de functie om een willekeurige gebruikersnaam te genereren. De gebruiker kan nu een willekeurige gebruikersnaam laten genereren door op de knop te klikken. Alleen moet ik dit nog verbeteren door de gebruikersnaam op de server te genereren in plaats van client-side (met JavaScript in de browser) want ik las https://goeiezaak.com/blog/vergelijking-van-server-side-tagging-met-andere-taggingmethoden/ dat dit beter zou moeten zijn. Ik zou later deze functie nog willen uitbreiden met het genereren van unieke gebruikersnamen door deze package te gebruiken: https://www.npmjs.com/package/unique-username-generator.
 
 <img width="424" alt="Scherm%C2%ADafbeelding%202025-03-23%20om%2018 44 05" src="https://github.com/user-attachments/assets/91f5a687-00c1-4639-bd36-01c5fbda28e5" />
 <img width="1122" alt="Scherm%C2%ADafbeelding%202025-03-19%20om%2019 42 47" src="https://github.com/user-attachments/assets/3e56917c-66a7-4d41-9a47-fb38ae83aaae" />
@@ -93,6 +93,35 @@ Ik heb de account pagina toegevoegd en hierin kan de gebruiker zijn/haar gebruik
 
 <img width="975" alt="Scherm%C2%ADafbeelding%202025-03-23%20om%2019 43 42" src="https://github.com/user-attachments/assets/c5b54529-7341-436f-9d23-8585b1e8cac1" />
 
-Als de gebruiker nog niet is ingelogd kan hij/zij ook niet op de account pagina komen. Dit heb ik gedaan met de functie authMiddleware. In eerste instantie werkte dit niet zoals verwacht, omdat ook niet-ingelogde gebruikers toegang hadden tot de account pagina. Na onderzoek ontdekte ik dat elke bezoeker automatisch een sessie krijgt, ook als hij/zij niet is ingelogd. Daarom moest ik dus ook ‘!req.session.userId’ toevoegen. Door deze extra controle toe te voegen, zorgde ik ervoor dat alleen ingelogde gebruikers de account pagina kunnen bezoeken.
+Als de gebruiker nog niet is ingelogd kan hij/zij ook niet op de account pagina komen. Dit heb ik gedaan met authMiddleware. In eerste instantie werkte dit niet zoals verwacht, omdat ook niet-ingelogde gebruikers toegang hadden tot de account pagina. Na onderzoek ontdekte ik dat elke bezoeker automatisch een sessie krijgt, ook als hij/zij niet is ingelogd. Daarom moest ik dus ook ‘!req.session.userId’ toevoegen. Door deze extra controle toe te voegen, zorgde ik ervoor dat alleen ingelogde gebruikers de account pagina kunnen bezoeken.
 
 <img width="814" alt="Scherm%C2%ADafbeelding%202025-03-23%20om%2019 48 48" src="https://github.com/user-attachments/assets/bca45fcf-8528-4fb0-ab72-77c6250c4802" />
+
+### Feedback gesprek
+
+Helaas heb ik deze week geen feedback gesprek gehad, want ik was ziek.
+
+## Week 7
+
+Deze week ben ik bezig geweest met het personaliseren van de app om de gebruikerservaring te verbeteren. Een van de dingen die ik heb toegevoegd is het kunnen zien van de gebruikersnaam rechtsboven in de navigatie. Als de gebruiker nog niet is ingelogd staat er ‘Account’ en zodra de gebruiker is ingelogd komt daar de gebruikersnaam te staan.
+
+<img width="695" alt="Scherm%C2%ADafbeelding%202025-03-30%20om%2018 25 58" src="https://github.com/user-attachments/assets/d71e314c-87ae-4380-b645-155d856974e9" />
+![Scherm%C2%ADafbeelding%202025-03-30%20om%2019 46 22](https://github.com/user-attachments/assets/86fb1615-5bdf-463d-800f-500776cae7ac)
+
+Deze code controleert of de username beschikbaar is, wat betekent dat de gebruiker is ingelogd. Als dat het geval is, wordt de gebruikersnaam als link naar de account pagina weergegeven. Als de gebruiker niet is ingelogd, verschijnt er ‘Account’ en dat is de link naar de inlogpagina. Dit maakt de navigatie altijd relevant.
+
+Om ervoor te zorgen dat de gebruikersgegevens beschikbaar zijn voor de views, heb ik de volgende middleware toegevoegd aan de server. De gebruikersnaam en e-mailadres worden uit de sessie gehaald en zijn beschikbaar voor alle views van de app.
+
+<img width="714" alt="Scherm%C2%ADafbeelding%202025-03-30%20om%2018 29 43" src="https://github.com/user-attachments/assets/c35e2d13-b757-4ebe-aa22-025ed2e186ba" />
+
+Ook ben ik bezig geweest met dat de gebruiker recepten kan toevoegen tot zijn/haar favorieten. De favoriete recepten worden dan bewaard, zelfs wanneer de gebruiker de app sluit en later opnieuw inlogt.
+
+<img width="1470" alt="Scherm%C2%ADafbeelding%202025-03-30%20om%2019 56 31" src="https://github.com/user-attachments/assets/03fe2eac-9d5d-4353-a664-7751438fb469" />
+
+De favoriete recepten van de gebruiker worden opgeslagen in MongoDB, in de ‘users’ collectie. Het recept-ID wordt toegevoegd aan de ‘likes’ array, waardoor de favorieten aan het gebruikersprofiel worden gekoppeld en bewaard blijven. Gebruikers kunnen favorieten ook weer verwijderen, en deze wijzigingen worden dan weer gesynchroniseerd met de database.
+
+<img width="904" alt="Scherm%C2%ADafbeelding%202025-03-30%20om%2019 48 27" src="https://github.com/user-attachments/assets/e461a39a-e94c-4b8f-96b6-12470320f7c6" />
+
+De gebruikers-ID wordt opgeslagen in de sessie, en met behulp van authMiddleware wordt gecontroleerd of de gebruiker is ingelogd. Als de gebruiker niet is ingelogd, wordt hij/zij doorgestuurd naar de inlogpagina.
+
+Op dit moment werkt het toevoegen van een recept aan de favorieten wel als de gebruiker is ingelogd, maar niet als de gebruiker nog niet is ingelogd. Ik weet niet precies waar de fout zit, dus ga ik dit tijdens het feedback gesprek aan Berry vragen.
