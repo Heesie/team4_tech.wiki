@@ -106,7 +106,7 @@ Helaas heb ik deze week geen feedback gesprek gehad, want ik was ziek.
 Deze week ben ik bezig geweest met het personaliseren van de app om de gebruikerservaring te verbeteren. Een van de dingen die ik heb toegevoegd is het kunnen zien van de gebruikersnaam rechtsboven in de navigatie. Als de gebruiker nog niet is ingelogd staat er ‘Account’ en zodra de gebruiker is ingelogd komt daar de gebruikersnaam te staan.
 
 <img width="695" alt="Scherm%C2%ADafbeelding%202025-03-30%20om%2018 25 58" src="https://github.com/user-attachments/assets/d71e314c-87ae-4380-b645-155d856974e9" />
-![Scherm%C2%ADafbeelding%202025-03-30%20om%2019 46 22](https://github.com/user-attachments/assets/86fb1615-5bdf-463d-800f-500776cae7ac)
+<img width="809" alt="Scherm­afbeelding 2025-03-30 om 19 46 22" src="https://github.com/user-attachments/assets/582c8d46-93d8-4256-9f7e-6349be7f44e0" />
 
 Deze code controleert of de username beschikbaar is, wat betekent dat de gebruiker is ingelogd. Als dat het geval is, wordt de gebruikersnaam als link naar de account pagina weergegeven. Als de gebruiker niet is ingelogd, verschijnt er ‘Account’ en dat is de link naar de inlogpagina. Dit maakt de navigatie altijd relevant.
 
