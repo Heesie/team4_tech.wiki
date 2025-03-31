@@ -77,15 +77,11 @@ De animatie voor de tomaat heb ik gecreëerd met de onderstaande CSS:
 <img width="287" alt="Scherm­afbeelding 2025-03-24 om 13 25 44" src="https://github.com/user-attachments/assets/7993a05a-311d-4236-bfdc-7753231d8429" />
 
 
-Daarnaast heb ik de ingrediënten wat vormgegeven door een like-functie toe te voegen. Als je op het hartje klikt, wordt de schaal van het hartje groter. De beschrijving van het recept heb ik ingekort, zodat er nu slechts drie regels tekst worden weergegeven. Dit doe je met de CSS regel webkit-line-clamp: 3;, die ik ook kan aanpassen naar andere aantallen regels.
+Daarnaast heb ik de ingrediënten wat vormgegeven door een like-functie toe te voegen. met de animatie als je op het hartje klikt, wordt de schaal van het hartje groter. De beschrijving van het recept heb ik ingekort, zodat er nu slechts drie regels tekst worden weergegeven. Dit doe je met de CSS regel webkit-line-clamp: 3;, die ik ook kan aanpassen naar andere aantallen regels.
 
 <img width="614" alt="Scherm­afbeelding 2025-03-24 om 13 26 34" src="https://github.com/user-attachments/assets/43d3a7ed-858a-49a5-a470-ff64ac177e6d" />
 <img width="382" alt="Scherm­afbeelding 2025-03-24 om 13 27 10" src="https://github.com/user-attachments/assets/0156ba65-5a89-4725-95f3-c34fb5f61b4f" />
 
-
-Ook heb ik een notificatie toegevoegd voor de like-functie. Wanneer je een recept liket, wordt een melding weergegeven dat het recept is toegevoegd aan je gelikede items. Dit heb ik gerealiseerd met de onderstaande JavaScript code:
-
-<img width="633" alt="Scherm­afbeelding 2025-03-24 om 13 27 30" src="https://github.com/user-attachments/assets/687ce2b8-0e14-4ac8-9d66-acd52c4419d5" />
 
 Verder heb ik logo’s ontworpen voor zowel desktop- als mobiele weergave. Afhankelijk van de schermgrootte wordt het juiste logo weergegeven, door gebruik te maken van responsieve technieken. 
 <img width="772" alt="Scherm­afbeelding 2025-03-24 om 13 28 39" src="https://github.com/user-attachments/assets/f7d7d65d-674e-41bb-8b4a-d785eee43068" />
@@ -98,8 +94,18 @@ In de komende week ga ik verder met het vormgeven van de pagina’s.
 <img width="1436" alt="Scherm­afbeelding 2025-03-24 om 13 30 24" src="https://github.com/user-attachments/assets/9a0e521a-4fbe-4427-8d77-2768e64bac07" />
 
 
-
 ## Week 5
+Ik ben aan de slag gegaan met het responsive maken van de header, waarin de navigatiebalk zich bevindt. Voor mobiele schermen verschijnt er nu een menu-icoon (hamburger menu) waarmee gebruikers het navigatiemenu kunnen openen en sluiten. Op desktop wordt de volledige menubalk standaard weergegeven.
+
+Om dit te realiseren, heb ik in de CSS gebruik gemaakt van media queries om de weergave aan te passen op basis van de schermgrootte. Daarnaast heb ik in JavaScript een functie toegevoegd om het mobiele menu in en uit te klappen wanneer erop geklikt wordt. Hierdoor blijft de navigatie intuïtief en gebruiksvriendelijk, ongeacht het apparaat dat wordt gebruikt.
+<img width="387" alt="Scherm­afbeelding 2025-03-31 om 20 42 01" src="https://github.com/user-attachments/assets/850d0bfc-fbde-4aad-aa58-6446c6fc5a1d" />
+<img width="1438" alt="Scherm­afbeelding 2025-03-31 om 20 42 11" src="https://github.com/user-attachments/assets/3e92081a-a7e1-4e7e-82bc-5c3ecc2d76ab" />
+
+
+
+
+
+## Week 6
 
 In week 5 heb ik de laatste puntjes op de i gezet bij de vormgeving van de website. Een belangrijk onderdeel hiervan was het volledig responsive maken van de interface.
 <img width="295" alt="Scherm­afbeelding 2025-03-31 om 20 24 36" src="https://github.com/user-attachments/assets/d00d9922-6c62-462f-8d18-5a16749bb867" />
@@ -115,16 +121,14 @@ De afgelopen weken heb ik vooral in de CSS gewerkt om de styling te optimalisere
 
 
 Verder heb ik een notificatie functie toegevoegd: wanneer een gebruiker een recept liket, ontvangt hij of zij een melding waarin staat dat het recept is toegevoegd aan de favorieten.
-<img width="1440" alt="Scherm­afbeelding 2025-03-31 om 20 30 29" src="https://github.com/user-attachments/assets/e22acee5-18db-4566-a1f0-0371a743d50b" />
-
+<img width="633" alt="Scherm­afbeelding 2025-03-24 om 13 27 30" src="https://github.com/user-attachments/assets/687ce2b8-0e14-4ac8-9d66-acd52c4419d5" />
 
 
 
 Door alles om te zetten naar custom properties heb ik gezorgd voor een consistente en efficiënte codeflow, waardoor toekomstige aanpassingen eenvoudiger zijn.
 
 
-
-## Week 6
+## Week 7
 In de laatste weken heb ik de puntjes op de i gezet en de website verder uitgewerkt. Een van de belangrijkste toevoegingen was dark mode, waarmee gebruikers tussen een lichte en donkere modus kunnen wisselen voor een betere gebruikservaring.
 
 
