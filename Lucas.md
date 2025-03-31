@@ -128,10 +128,10 @@ Vragen:
 - Ik heb de code voor de API weg gehaald, en bij elke route ervoor gezorgd dat de Data uit de Mongo database komt en niet van de externe databsi (Rapidi), dit had ik eerste gedaan om ervoor te zorgen dat we alle data konden gebruiken voor onze templates. De reden voor deze code weghalen was, dat deze code overbodig was en ervoor zorgde dat het inladen van de pagina's erg traag ging. Zodra deze code weg was ging het veel snelelr ook. Op de afbeelding hieronder zoe je hoe ik het voor het beginscherm heb aangepast. 
 ![image](https://github.com/user-attachments/assets/e3a6d96f-6ee6-48b6-9d34-6431f4462b73)
 
-- 
+- Voor het receptenscherm waar een specefiek recept op staat heb ik gekeken naar hoe de data in de databse staan. Dit heb ik gedaan om het op de juiste manier in de code te zetten. Eerst kreeg ik namelijk dat er [object, object, etc] stond.
 <img width="676" alt="image" src="https://github.com/user-attachments/assets/2a6e7c9f-90e5-4f0b-bb4a-5d82c1cc4664" />
 
-- 
+-  Uit eindelijk, heb ik het zo in de code verwerkt:
 ![image](https://github.com/user-attachments/assets/1998b9d8-8b33-4ef0-8f86-c52e452dbb23)
 
 
