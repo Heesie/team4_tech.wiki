@@ -97,3 +97,33 @@ In de komende week ga ik verder met het vormgeven van de pagina’s.
 <img width="1436" alt="Scherm­afbeelding 2025-03-24 om 13 30 24" src="https://github.com/user-attachments/assets/9a0e521a-4fbe-4427-8d77-2768e64bac07" />
 
 
+
+Week 5
+In week 5 heb ik de laatste puntjes op de i gezet bij de vormgeving van de website. Een belangrijk onderdeel hiervan was het volledig responsive maken van de interface.
+
+Mijn focus lag vooral op het optimaliseren van het responsive design en het afronden van de receptpagina. Ik heb de hoofdschermen en startschermen verbeterd en de receptpagina verder vormgegeven. Daarnaast heb ik custom properties aangemaakt om de code overzichtelijk en efficiënt te houden. Dit heb ik handmatig aangepast in de CSS, waarbij ik standaardinstellingen heb gemaakt voor border shadows, radius, kleuren en achtergrondkleuren van bepaalde elementen. Hierdoor is de code beter te onderhouden en consistent in styling.
+
+De afgelopen weken heb ik vooral in de CSS gewerkt om de styling te optimaliseren. Daarnaast hebben we besloten het logo aan te passen naar Cook Buddy, omdat de focus van de website ligt op het matchen van recepten. Verder heb ik een notificatiefunctie toegevoegd: wanneer een gebruiker een recept liket, ontvangt hij of zij een melding waarin staat dat het recept is toegevoegd aan de favorieten.
+
+Door alles om te zetten naar custom properties heb ik gezorgd voor een consistente en efficiënte codeflow, waardoor toekomstige aanpassingen eenvoudiger zijn.
+
+
+
+Week 6
+In de laatste weken heb ik de puntjes op de i gezet en de website verder geoptimaliseerd. Een van de belangrijkste toevoegingen was dark mode, waarmee gebruikers tussen een lichte en donkere modus kunnen wisselen voor een betere gebruikservaring.
+
+Daarnaast heb ik opnieuw gewerkt aan het verbeteren van de responsiviteit van de website. Voor de mobiele versie heb ik een summary-element gebruikt om content overzichtelijk in te klappen. Op de desktopversie heb ik een automatisch uitklapbare summary geïmplementeerd met behulp van een stukje code dat ik via ChatGPT heb gekregen. Dit zorgt ervoor dat de content intuïtiever en gebruiksvriendelijker wordt gepresenteerd op verschillende apparaten.
+<img width="297" alt="Scherm­afbeelding 2025-03-31 om 19 36 22" src="https://github.com/user-attachments/assets/04181b7a-7780-4a8a-92f9-2e7215936635" />
+<img width="1141" alt="Scherm­afbeelding 2025-03-31 om 19 36 33" src="https://github.com/user-attachments/assets/f4100acc-b37a-4072-8b13-88c43117ee29" />
+<img width="297" alt="Scherm­afbeelding 2025-03-31 om 19 36 22" src="https://github.com/user-attachments/assets/d7c2a70d-7d8f-4a0d-8ce4-79eb11c1932f" />
+<img width="1141" alt="Scherm­afbeelding 2025-03-31 om 19 36 33" src="https://github.com/user-attachments/assets/dd110018-3170-4f0f-b72b-4568f7ddd942" />
+
+
+
+
+Een groot deel van mijn tijd deze week heb ik besteed aan het opschonen van de CSS-bestanden. De structuur was chaotisch: er stonden verwijzingen naar elementen die niet meer bestonden en de opmaak was rommelig. Ik heb overbodige regels verwijderd, de code beter geordend en ervoor gezorgd dat alles efficiënter is opgebouwd.
+
+Door deze verbeteringen is de website niet alleen visueel consistenter en prettiger in gebruik, maar ook technisch beter georganiseerd en gemakkelijker uit te breiden in de toekomst.
+
+
+
