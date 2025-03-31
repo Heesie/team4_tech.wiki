@@ -1,7 +1,7 @@
 
 Individueel
 
-Week 1 
+## Week 1 
 
 - Met week 1 zijn we begonnen. Vorige week zijn we als groep bezig gegeaan met het brainstormen van een goed concept. We hadden daarbij de juiste API’s nodig en natuurlijk ook een goed concept, waarbij we de technische eisen het best in kunnen verwerken.
 - Ik heb wat concepten uitgewerkt. Maar naar overleg zijn die concepten het allebei niet geworden. Omdat we er niet genoeg api’s aan konden koppelen.
@@ -13,7 +13,7 @@ Week 1
 - Deze week was ik persoonlijk ook bezig met het maken van de formulieren en het opslaan van de data. Dat ging nog stug. Ik kwam er achter dat ik achterliep. In de les heb ik mijn inhaal slag gemaakt en ben ik weer terug op het pad. Berry had mij persooonlijk geholpen, omdat ik even de mis in ging met mijn bestanden en code. Ik was de draad kwijt.
 
 
-Week 2
+## Week 2
 
 
 Groeps -> 
@@ -32,7 +32,7 @@ gen een paar dingen aangelopen. Json package en ejs was nog niet geïnstalleerd 
 <img width="506" alt="Scherm­afbeelding 2025-03-07 om 10 03 46" src="https://github.com/user-attachments/assets/00387180-1dcf-4e1f-874f-2329e2e63b04" />
 
 
-Week 3
+## Week 3
 
 
 
@@ -65,7 +65,8 @@ app.post('/stats', upload.single('uploaded_file'), function (req, res) {
 
 Qua styling heb ik verder gewerkt aan de opmaak van de pagina’s. Op dit moment staan alle stijlen nog in de .ejs bestanden, maar waarschijnlijk gaan we later overstappen naar een apart stylesheet. Ook ben ik begonnen met het maken van de loader en footer van de app. Voor de Recept Finder heb ik een stukje code geschreven waarmee de geselecteerde informatie van de gebruiker wordt opgehaald. In de console-log wordt vervolgens de juiste data weergegeven.
 
-Week 4
+## Week 4
+
 In week 4 ben ik verder gegaan met het vormgeven van de frontend van mijn project. Ik heb verschillende animaties toegevoegd voor de visuele vormgeving van de website. Zo heb ik een tomaat rustig laten stuiteren als een introductieelement. De tomaat komt kort in beeld en stelt zich voor met een welkom. Daarnaast heb ik een prullenbak die trilt voor een melding. Dit komt voort uit een functie waarbij je ingrediënten die je wilt weggooien kunt gebruiken voor recepten. (update : de animatie gebruik ik niet meer voor de website)
 
 De animatie voor de tomaat heb ik gecreëerd met de onderstaande CSS:
@@ -98,7 +99,8 @@ In de komende week ga ik verder met het vormgeven van de pagina’s.
 
 
 
-Week 5
+## Week 5
+
 In week 5 heb ik de laatste puntjes op de i gezet bij de vormgeving van de website. Een belangrijk onderdeel hiervan was het volledig responsive maken van de interface.
 
 Mijn focus lag vooral op het optimaliseren van het responsive design en het afronden van de receptpagina. Ik heb de hoofdschermen en startschermen verbeterd en de receptpagina verder vormgegeven. Daarnaast heb ik custom properties aangemaakt om de code overzichtelijk en efficiënt te houden. Dit heb ik handmatig aangepast in de CSS, waarbij ik standaardinstellingen heb gemaakt voor border shadows, radius, kleuren en achtergrondkleuren van bepaalde elementen. Hierdoor is de code beter te onderhouden en consistent in styling.
@@ -109,7 +111,7 @@ Door alles om te zetten naar custom properties heb ik gezorgd voor een consisten
 
 
 
-Week 6
+## Week 6
 In de laatste weken heb ik de puntjes op de i gezet en de website verder uitgewerkt. Een van de belangrijkste toevoegingen was dark mode, waarmee gebruikers tussen een lichte en donkere modus kunnen wisselen voor een betere gebruikservaring.
 
 
