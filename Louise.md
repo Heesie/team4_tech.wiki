@@ -110,20 +110,15 @@ Door alles om te zetten naar custom properties heb ik gezorgd voor een consisten
 
 
 Week 6
-In de laatste weken heb ik de puntjes op de i gezet en de website verder geoptimaliseerd. Een van de belangrijkste toevoegingen was dark mode, waarmee gebruikers tussen een lichte en donkere modus kunnen wisselen voor een betere gebruikservaring.
+In de laatste weken heb ik de puntjes op de i gezet en de website verder uitgewerkt. Een van de belangrijkste toevoegingen was dark mode, waarmee gebruikers tussen een lichte en donkere modus kunnen wisselen voor een betere gebruikservaring.
 
-Daarnaast heb ik opnieuw gewerkt aan het verbeteren van de responsiviteit van de website. Voor de mobiele versie heb ik een summary-element gebruikt om content overzichtelijk in te klappen. Op de desktopversie heb ik een automatisch uitklapbare summary geïmplementeerd met behulp van een stukje code dat ik via ChatGPT heb gekregen. Dit zorgt ervoor dat de content intuïtiever en gebruiksvriendelijker wordt gepresenteerd op verschillende apparaten.
+
+<img width="395" alt="Scherm­afbeelding 2025-03-31 om 20 18 08" src="https://github.com/user-attachments/assets/ba123e76-8060-418c-9fde-5f5e3838e1c4" />
+
+Daarnaast heb ik opnieuw gewerkt aan het verbeteren van de responsiviteit van de website. Voor de mobiele versie heb ik een summary-element gebruikt om content overzichtelijk in te klappen. Op de desktopversie heb ik een automatisch uitklapbare summary toegevoegd met behulp van een stukje code dat ik via ChatGPT heb gekregen. Dit zorgt ervoor dat de content intuïtiever en gebruiksvriendelijker wordt gepresenteerd op verschillende apparaten.
 <img width="297" alt="Scherm­afbeelding 2025-03-31 om 19 36 22" src="https://github.com/user-attachments/assets/04181b7a-7780-4a8a-92f9-2e7215936635" />
 <img width="1141" alt="Scherm­afbeelding 2025-03-31 om 19 36 33" src="https://github.com/user-attachments/assets/f4100acc-b37a-4072-8b13-88c43117ee29" />
-<img width="297" alt="Scherm­afbeelding 2025-03-31 om 19 36 22" src="https://github.com/user-attachments/assets/d7c2a70d-7d8f-4a0d-8ce4-79eb11c1932f" />
-<img width="1141" alt="Scherm­afbeelding 2025-03-31 om 19 36 33" src="https://github.com/user-attachments/assets/dd110018-3170-4f0f-b72b-4568f7ddd942" />
 
+Een groot deel van mijn tijd deze week heb ik besteed aan het opschonen van de CSS-bestanden. De structuur was chaotisch: er stonden verwijzingen naar elementen die niet meer bestonden en de opmaak was rommelig. Ik heb overbodige regels verwijderd, de code beter geordend en ervoor gezorgd dat alles efficiënter is opgebouwd. Ik ben begonnen met het maken van css bestanden voor elk ejs. Dit ga ik wel in de laatste week veranderen. Ik ga namelijk de styles in de html zelf zetten. Maar eerst begon ik met het ontleden van de css.Zo kreeg ik overzicht van de styles.  Door deze verbeteringen is de website niet alleen visueel consistenter en prettiger in gebruik, maar ook technisch beter georganiseerd en gemakkelijker uit te breiden in de toekomst.
 
-
-
-Een groot deel van mijn tijd deze week heb ik besteed aan het opschonen van de CSS-bestanden. De structuur was chaotisch: er stonden verwijzingen naar elementen die niet meer bestonden en de opmaak was rommelig. Ik heb overbodige regels verwijderd, de code beter geordend en ervoor gezorgd dat alles efficiënter is opgebouwd.
-
-Door deze verbeteringen is de website niet alleen visueel consistenter en prettiger in gebruik, maar ook technisch beter georganiseerd en gemakkelijker uit te breiden in de toekomst.
-
-
-
+<img width="204" alt="Scherm­afbeelding 2025-03-31 om 20 19 09" src="https://github.com/user-attachments/assets/4ae11ff3-4ee2-4553-a4b2-0a70b0e4619a" />
