@@ -125,7 +125,7 @@ Vragen:
 
 ![image](https://github.com/user-attachments/assets/b8091372-4380-4d97-9f33-dab41f4f0b3f)
 
-- 
+- Ik heb de code voor de API weg gehaald, en bij elke route ervoor gezorgd dat de Data uit de Mongo database komt en niet van de externe databsi (Rapidi), dit had ik eerste gedaan om ervoor te zorgen dat we alle data konden gebruiken voor onze templates. De reden voor deze code weghalen was, dat deze code overbodig was en ervoor zorgde dat het inladen van de pagina's erg traag ging. Zodra deze code weg was ging het veel snelelr ook. Op de afbeelding hieronder zoe je hoe ik het voor het beginscherm heb aangepast. 
 ![image](https://github.com/user-attachments/assets/e3a6d96f-6ee6-48b6-9d34-6431f4462b73)
 
 - 
