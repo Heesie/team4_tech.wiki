@@ -134,6 +134,9 @@ Vragen:
 -  Uit eindelijk, heb ik het zo in de code verwerkt:
 ![image](https://github.com/user-attachments/assets/1998b9d8-8b33-4ef0-8f86-c52e452dbb23)
 
+Vragen:
+- Hoe kan ik het beste de geselecteerde filteropties weergeven?
+
 
 
 
