@@ -121,6 +121,7 @@ Vragen:
 <img width="365" alt="image" src="https://github.com/user-attachments/assets/c8a90b67-e273-4df2-8deb-ff9fd7ce371c" />
 
 - de opmaak voor het geselecteerde filters deel ga ik nog maken.
+- Hier heb ik de route naar het receptenscherm gemaakt. Eerst word alle data vuit de database opgehaald, vervolgens word de pagina met de data van de recipe id geladen op de route /recipe/:id. op deze pagina word het ejs bestand recept.ejs gerenderd.
 
 ![image](https://github.com/user-attachments/assets/b8091372-4380-4d97-9f33-dab41f4f0b3f)
 
