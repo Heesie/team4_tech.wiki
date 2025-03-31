@@ -102,10 +102,17 @@ In de komende week ga ik verder met het vormgeven van de pagina’s.
 ## Week 5
 
 In week 5 heb ik de laatste puntjes op de i gezet bij de vormgeving van de website. Een belangrijk onderdeel hiervan was het volledig responsive maken van de interface.
+<img width="295" alt="Scherm­afbeelding 2025-03-31 om 20 24 36" src="https://github.com/user-attachments/assets/d00d9922-6c62-462f-8d18-5a16749bb867" />
 
-Mijn focus lag vooral op het optimaliseren van het responsive design en het afronden van de receptpagina. Ik heb de hoofdschermen en startschermen verbeterd en de receptpagina verder vormgegeven. Daarnaast heb ik custom properties aangemaakt om de code overzichtelijk en efficiënt te houden. Dit heb ik handmatig aangepast in de CSS, waarbij ik standaardinstellingen heb gemaakt voor border shadows, radius, kleuren en achtergrondkleuren van bepaalde elementen. Hierdoor is de code beter te onderhouden en consistent in styling.
 
-De afgelopen weken heb ik vooral in de CSS gewerkt om de styling te optimaliseren. Daarnaast hebben we besloten het logo aan te passen naar Cook Buddy, omdat de focus van de website ligt op het matchen van recepten. Verder heb ik een notificatiefunctie toegevoegd: wanneer een gebruiker een recept liket, ontvangt hij of zij een melding waarin staat dat het recept is toegevoegd aan de favorieten.
+Mijn focus lag vooral op het optimaliseren van het responsive design en het afronden van de de recept website. Daarnaast heb ik custom properties aangemaakt om de code overzichtelijk en efficiënt te houden. Dit heb ik handmatig aangepast in de CSS, waarbij ik standaardinstellingen heb gemaakt voor border shadows, radius, kleuren en achtergrondkleuren van bepaalde elementen. Hierdoor is de code beter te onderhouden en consistent in styling.
+<img width="287" alt="Scherm­afbeelding 2025-03-31 om 20 27 58" src="https://github.com/user-attachments/assets/e657cf79-546f-4814-a9cc-fe5a636e17e4" />
+
+
+De afgelopen weken heb ik vooral in de CSS gewerkt om de styling te optimaliseren. Daarnaast hebben we besloten het logo aan te passen naar Cook Buddy, omdat de focus van de website ligt op het matchen van recepten. Verder heb ik een notificatie functie toegevoegd: wanneer een gebruiker een recept liket, ontvangt hij of zij een melding waarin staat dat het recept is toegevoegd aan de favorieten.
+<img width="125" alt="Scherm­afbeelding 2025-03-31 om 19 32 41" src="https://github.com/user-attachments/assets/302e052c-7956-4571-bb88-ab1415b30eec" />
+<img width="177" alt="Scherm­afbeelding 2025-03-31 om 19 32 19" src="https://github.com/user-attachments/assets/1c788432-1dfc-4bf4-90b3-773e01a2fffc" />
+
 
 Door alles om te zetten naar custom properties heb ik gezorgd voor een consistente en efficiënte codeflow, waardoor toekomstige aanpassingen eenvoudiger zijn.
 
