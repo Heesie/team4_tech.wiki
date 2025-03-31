@@ -2,7 +2,7 @@ Lucas
 
 # Individueel:
 
-## # **WEEK 1**
+## # **WEEK 3**
 
 - Deze week heb ik veel vooruitgang geboekt met de opdrachten op DLO en uit de slides, dit heeft mij een beter beeld gegeven van wat er dit project verwacht word. https://github.com/Heesie/tech
 - Ik heb drie concepten bedacht voor onze app/website 
@@ -59,7 +59,7 @@ De Tasty API biedt toegang tot een uitgebreide verzameling recepten en kookinstr
 - Edamam: Gratis versie beschikbaar met beperkte verzoeken.
 - Yummly: Gratis versie beschikbaar met beperkte verzoeken.
 
-# Week 2:
+# Week 4:
 
 ## Wat heb ik afgelopen week gedaan?
 
@@ -98,7 +98,7 @@ Om een beter beeld te krijgen van de app/website, heb ik schetsen (wireframes) g
 ### Prototypen en Uitwerken  
 We hebben de schermen verder uitgewerkt in Figma om een beter beeld te krijgen van de structuur en functionaliteit. Vanaf aankomend weeken gaan we beginnen aan het coderen van de verschillende pagina's. Daarna voegen we stap voor stap de filter- en zoekfuncties toe. De wireframes zorgen ervor dat we altijd een stapje terug kunnen doen en hier weer meer inspiratie voor op kunnen doen.
 
-# Week 3
+# Week 5
 
 - Ik ben begin deze week begonnen met het maken van een template voor het mainscherm, op dit scherm kan de gebruiker alle recepten vinden, filteren en zoeken. 
 <img width="365" alt="image" src="https://github.com/user-attachments/assets/ee08b594-f60f-489d-9806-cd88ef1473bd" />
@@ -113,7 +113,7 @@ Vragen:
 - wat is het belangrijkste waar we aankomende week op moeten letten?
 - Zijn er taken onder front-end die we nog niet besporken hebben dit wij nog wel moeten uitvoeren?
 
-# Week 4
+# Week 6
 
 - Deze week heb ik de filteropties een mooiere opmaak gegeven. Ook heb ik deze werkend gemaakt. Hiervoor ben ik eerst gaa nkijken naar hoe de data van de recepten in de Mongo Database werden aangegeven. Vervolgens heb ik hierop de filteropties aangepast op bruikbare functies. Ook heb ik ervoor gezorgd dat de gebruiker kan zien welke filter er geselecteerd is. 
 
