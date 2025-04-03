@@ -165,7 +165,7 @@ Doorzettingsvermogen
 wilt graag nieuwe dingen proberen 
 deelt alles, communicatief
 Teamgericht
-
+Doorzettingsvermogen: Wanneer hij ergens aan begint, zet hij door tot het af is. Doet zijn best om he
 
 
 
