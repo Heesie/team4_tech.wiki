@@ -153,13 +153,14 @@ Op dit moment moet een gebruiker ingelogd zijn om een recept te kunnen liken. Al
 
 Aanpassing van de grid op de liked-pagina:
 Ik heb ook de layout van de liked-pagina verbeterd. Hiervoor heb ik meerdere @media-queries toegevoegd, zodat de grid zich netjes aanpast aan verschillende schermformaten. Dit zorgt ervoor dat de recepten op zowel grote als kleine schermen overzichtelijk blijven en netjes onder elkaar verschijnen wanneer het scherm kleiner wordt.
+<img width="880" alt="Scherm­afbeelding 2025-04-03 om 16 37 50" src="https://github.com/user-attachments/assets/d37efd58-063b-4b54-bc60-94752f2081dd" />
+<img width="337" alt="Scherm­afbeelding 2025-04-03 om 16 38 13" src="https://github.com/user-attachments/assets/bc1e64ea-322d-44f5-af9f-001ab6342189" />
 
-<img width="883" alt="Scherm­afbeelding 2025-04-03 om 16 
-<img width="342" alt="Scherm­afbeelding 2025-04-03 om 16 33 27" src="https://github.com/user-attachments/assets/c3a801f8-99c7-46e6-8cbf-3d3f6f94a77a" />
-33 04" src="https://github.com/user-attachments/assets/27e13fac-e102-4cf8-aa76-3ded9eceff9d" /> 
 
 Probleem bij het registreren:
 Tijdens het testen kwam ik een probleem tegen. Wanneer een gebruiker een nieuw account aanmaakt, wordt hij automatisch doorgestuurd naar de loginpagina. Maar op dat moment krijgt hij direct de melding: "You need to be logged in to like this recipe." terwijl hij zich net heeft geregistreerd en nog niet eens iets heeft geliket. Dit is verwarrend, omdat de melding niet relevant is voor het registratieproces.
+<img width="284" alt="Scherm­afbeelding 2025-04-03 om 16 38 52" src="https://github.com/user-attachments/assets/4215ace2-cbbf-46e6-927a-179b3fcc6aca" />
+
 
 Oplossing (voor nu):
 Ik heb verschillende manieren geprobeerd om dit probleem op te lossen, maar vanwege tijdgebrek heb ik besloten de functie voorlopig zo te laten. Dit betekent dat een nieuwe gebruiker na registratie nog steeds die melding krijgt. Op een later moment kan ik dit verder onderzoeken en verbeteren, bijvoorbeeld door een onderscheid te maken tussen een login- en registratiemelding.
