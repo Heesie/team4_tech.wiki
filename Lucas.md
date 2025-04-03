@@ -8,6 +8,10 @@ Lucas
 - Ik heb drie concepten bedacht voor onze app/website 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/0eb2f2aa-85e9-4a74-951c-8adc7e86ac86" />
 
+IMG_1526 2.HEIC
+IMG_1525 2.HEIC
+IMG_1524 2.HEIC
+
 - Uiteindelijk hebben we samen voor een ander concept gekozen namelijk: Een recepten app/website. Dit is verder te lezen in onze algemene Productbiografie onder het kopje concept.
 
 ### ## API Onderzoek
