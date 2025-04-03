@@ -576,5 +576,5 @@ Account: Wachtwoordeisen bij registratie duidelijker tonen.
 Vormgeving: Marges, hiërarchie en klikbare elementen verbeteren.
 Extra: Vegetarische filter en login vóór liken toevoegen.
 
-# Week 7
+# Week 8
 
