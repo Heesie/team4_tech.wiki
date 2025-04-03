@@ -146,7 +146,7 @@ Hier heb ik lang meem moeten worstelen en ik liep wel vaak vast met de code. Ach
 ## WEEK 5
 
 In deze week heb ik in de backend tools geïnstalleerd die de code netter weten te maken en ook kunnen compressen. 
-Dit zijn o.a. ESlint, stylelint, editorconfig, cleancss
+Dit zijn o.a. ESlint, stylelint, editorconfig, cleancss, lazy load voor de images.
 
 <img width="489" alt="codelint" src="https://github.com/user-attachments/assets/11787a6c-afa1-4394-8b93-208c2cb8903b" />
 
