@@ -396,12 +396,44 @@ Planning:
 - Gebruiker inloggen maken
 - API werkend maken in de website
 - de styling van de startpagina en mainscherm
-- 
-- 
-- 
+-
+Ontwikkelen en Testen
+
+In deze week ligt de focus op het opzetten van de basisfunctionaliteiten van de webapplicatie en het uitvoeren van eerste tests om te valideren of de kernfunctionaliteiten correct werken.
+
+Development Plan
+
+Backend Ontwikkeling
+
+Opzetten van de server met Node.js en Express.
+
+Implementeren van de database met MongoDB.
+
+Basis CRUD-functionaliteiten voor receptenbeheer.
+
+Gebruikersauthenticatie implementeren (registratie, inloggen).
+
+API-koppeling met Spoonacular voor het ophalen van recepten.
+
+Frontend Ontwikkeling
+
+Opzetten van een basisstructuur met HTML, CSS en JavaScript.
+
+Integreren van een zoekbalk en filtersysteem.
+
+Eerste versie van de receptenpagina met dynamische weergave van recepten.
+
+Implementeren van het opslaan van favoriete recepten.
+
 
 # Week 4:
+in week 4 zijn we bezig met het werken aan de volgende verbeteringen en uitbreidingen voor de Cook Buddy webapplicatie.
 
+Backend Verbeteringen: We optimaliseren de databasequeries voor snellere laadtijden en voegen een cache-mechanisme toe voor veelgebruikte recepten. Daarnaast verbeteren we de gebruikersauthenticatie door wachtwoordherstel te integreren en voegen we logging en monitoring toe voor betere foutopsporing.
+
+Frontend Verbeteringen: Op basis van feedback voeren we UI-aanpassingen door, zoals duidelijkere knoppen en een betere lay-out. We implementeren een responsief ontwerp voor zowel desktop als mobiel, voegen animaties toe voor een soepelere gebruikerservaring, en verbeteren de navigatie en gebruikersflow. Ook optimaliseren we de laadtijden door efficiënter gebruik van afbeeldingen en scripts.
+
+Extra Functionaliteiten: We implementeren een dynamische boodschappenlijst waarmee ingrediënten toegevoegd kunnen worden. Ook wordt een beoordelings- en reviewsysteem voor recepten toegevoegd, evenals een gamification-element met badges voor actieve gebruikers en een voortgangssysteem. Sociale functionaliteiten, zoals het delen van recepten en reacties daarop, worden geïntroduceerd, en er wordt een notificatiesysteem toegevoegd voor gepersonaliseerde aanbevelingen en updates.
 # Week 5:
 Deze week hebben we ons gericht op het implementeren van de registratie- en inlogfunctionaliteiten van de app, met extra aandacht voor validatie en beveiliging. Omdat Louise de stijl verder oppakt, hebben wij ons voornamelijk gefocust op het opzetten van een solide authenticatiesysteem.
 
