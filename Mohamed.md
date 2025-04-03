@@ -159,5 +159,13 @@ hier heb ik een begin gemaakt maar het lukt nog niet echt.
 ![image](https://github.com/user-attachments/assets/2466d420-2d9f-46b7-8f63-ae3b338f240d)
 
 
+Feedback teamleden:
+
+Doorzettingsvermogen
+wilt graag nieuwe dingen proberen 
+deelt alles, communicatief
+Teamgericht
+
+
 
 
