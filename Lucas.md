@@ -86,7 +86,7 @@ Log in: Deze functie komt later tevoorschijn zodra er een recept wordt opgeslage
 Hier ga ik nog afbeeldingen bij zoeken voor meer visualisatie.
 - Doordat ik deze functies heb uitgetypt heb ik een beter beeld gekregen van de schermen die we daadwerkelijk willne toepassen aan onze app. Hier heb ik vervolgens ook me-fi schetsen van gemaakt: 
 
-![image](https://github.com/user-attachments/assets/a7c3bf7c-9868-413a-a887-ffff9490d4db)
+<img width="709" alt="image" src="https://github.com/user-attachments/assets/910f8a7e-ec06-43ae-bd91-1bf37eabe022" />
 
 - We hebben als team de schermen onderverdeeld. 
 - We hebben als team uiteindelijk gekozen voor de Tasty API, deze hebben wij gekozen omdat de API ons de meeste mogelijkheden geeft om onze functies die wij willen toepassen in onze website/app toe te passen. 
