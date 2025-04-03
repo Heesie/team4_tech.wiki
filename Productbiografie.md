@@ -610,3 +610,12 @@ Extra: Vegetarische filter en login vóór liken toevoegen.
 
 # Week 8
 
+In de laatste week zijn we bezig geweest met het afronden van de website door belangrijke verbeteringen aan de gebruikerservaring en technische structuur aan te brengen. We hebben de dark mode geïmplementeerd, waardoor gebruikers nu tussen een lichte en donkere modus kunnen schakelen. Daarnaast hebben we de responsiviteit verder geoptimaliseerd, met gebruik van het summary-element voor mobiele apparaten en een automatisch uitklapbare versie voor desktop.
+
+Verder hebben we de CSS-bestanden opgeschoond en geoptimaliseerd voor betere organisatie en efficiëntie. Het notificatiesysteem voor het liken van recepten werd verbeterd door gebruikers zonder account duidelijke meldingen te geven. De layout van de liked-pagina werd aangepast met behulp van @media-queries, zodat deze goed functioneert op verschillende schermformaten.
+
+Er werd ook een probleem opgelost met de registratie, waarbij nieuwe gebruikers onterecht een melding kregen. Hoewel dit tijdelijk werd opgelost, zal dit later verder worden aangepakt. De filteropties werden verbeterd door het toevoegen van pijltjes voor de dropdown en de mogelijkheid om geselecteerde filters te zien en te deselecteren.
+
+Tot slot hebben we het JavaScript-bestand geoptimaliseerd door routes om te zetten naar async functions en herhalingen in de code te minimaliseren door de fetchfromMongoDB functie toe te voegen. Deze verbeteringen maken de website gebruiksvriendelijker, efficiënter en beter georganiseerd.
+
+
