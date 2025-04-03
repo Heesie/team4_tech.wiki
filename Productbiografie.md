@@ -22,6 +22,8 @@ met onbekenden of nieuwe vrienden. De website maakt gebruik van NodeJs, MongoDB,
 * Welke keuzes heb je gemaakt om het ontwerp functioneel en gebruiksvriendelijk te maken voor de doelgroep?
 
 ## brainstorm concept
+![image](https://github.com/user-attachments/assets/cbc0515e-9025-4f93-91cd-62a070d059be)
+
 
 ## doelgroep
 “Bewuste kokers”
