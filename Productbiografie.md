@@ -43,7 +43,7 @@ De bewuste koks zijn mensen die graag koken, maar wel op hun eigen manier. De en
 - Een jongvolwassenen die regelmatig met vriendinnen eet en experimenteert met recepten.
 - Een moeder van een gezin van 4 kinderen die liever op drukke schooldagen een simpel gerecht kookt voor de kinderen.
 
-### Scope Plane ###
+## Scope Plane ##
 
 ## Welke interacties zijn er nodig?
 Voor de website zijn er verschillende interacties nodig om de gebruikerservaring te versoepelen.
