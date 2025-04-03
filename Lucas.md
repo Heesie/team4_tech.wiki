@@ -93,7 +93,7 @@ Hier ga ik nog afbeeldingen bij zoeken voor meer visualisatie.
 - We hebben als team de schermen onderverdeeld. 
 - We hebben als team uiteindelijk gekozen voor de Tasty API, deze hebben wij gekozen omdat de API ons de meeste mogelijkheden geeft om onze functies die wij willen toepassen in onze website/app toe te passen. 
 
-## Verslag Week 2 
+## Verslag Week 4 
 
 ### Oriënteren en Begrijpen  
 Deze week heb ik de mappenstructuur opgezet en de functies van de app uitgeschreven. Ik heb gekeken welke eisen nodig zijn om de app eenvoudig en handig te gebruiken: Een beginscherm zonder login, filteropties, een zoekfunctie, een receptenoverzicht en een rankingsysteem. We hebben als team gekozen voor de "Tasty API", omdat deze veel mogelijkheden biedt om recepten makkelijk te filteren en te zoeken. Hier hebben we samen over gespart en vonden de andere opties minder goed bij onze functies passen, hadden te weinig recepten of moesten we extra geld voor betalen om bepaalde functies te krijgen.
