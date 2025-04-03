@@ -144,6 +144,9 @@ Vragen:
 Vragen:
 - Hoe kan ik het beste de geselecteerde filteropties weergeven?
 
+# Week 8
+
+
 
 
 
