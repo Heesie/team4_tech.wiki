@@ -3,6 +3,10 @@ Welcome to the team4_tech wiki!
 # Week 1:
 
 # Fase 1 Oriënteren en begrijpen : 
+* Welke producteisen heb je onderzocht? 
+* In welke onderwerpen (technisch/visual/interactie) heb je je deze week verdiept? 
+* Welke oplossingen kun je gebruiken in het product? 
+* Welke is het meest geschikt en waarom?
 
 
 **Gebruikersbelangen** 
@@ -78,6 +82,10 @@ De Tasty API biedt toegang tot een uitgebreide verzameling recepten en kookinstr
 
 
 # Fase 2 Verbeelden en conceptualiseren: 
+
+* Welke belangen van de eindgebruiker heb je verwerkt in het concept? 
+* Hoe heb je ze gevalideerd? 
+* Welke keuzes heb je gemaakt om het ontwerp functioneel en gebruiksvriendelijk te maken voor de doelgroep?
 
 ## brainstorm concept
 
@@ -294,6 +302,22 @@ Matchen
 ### Lo-fi schermen (look & feel)
 
 ![Schermen_Project_Tech](https://github.com/user-attachments/assets/7509357e-46ee-4bfd-8d19-cc323b248f58)
+
+# Compententie D. Evalueren
+
+* Voldoet je prototype aan de randvoorwaarden die zijn gesteld? (validatie) 
+* Hoe heb dit geëvalueerd (test, gebruikersonderzoek)? 
+* Welke verbeteringen zou je in een volgende iteratie van het ontwerpproces willen doorvoeren?
+
+
+# Competentie E. samen ontwerpen
+
+Tijdens de feedbacksessies
+
+* Licht je jouw verslag toe aan je medestudenten (in jouw team) en de docent.
+* Stel je jouw feedbackvragen. Bepaal welke feedback bruikbaar is en verwerk dit in het verslag
+* Geef je constructieve feedback aan teamleden die bijdraagt aan het verbeteren van het prototype.
+* Stel hulpvragen aan je teamleden. Bij welke aspecten van jouw rol heb je hulp nodig?
 
 
 
