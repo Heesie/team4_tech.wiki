@@ -2,6 +2,8 @@ Welcome to the Cook Buddy!
 
 ![image](https://github.com/user-attachments/assets/013b8e14-97a7-4262-b47b-bb460075f520)
 
+Cook Buddy is een webapplicatie dat gebruikers gerechten laat kiezen die ze dan samen kunnen maken 
+met onbekenden of nieuwe vrienden. 
 
 # Week 1:
 
