@@ -147,6 +147,7 @@ Vragen:
 # Week 8
 
 
+<img width="865" alt="Scherm­afbeelding 2025-04-03 om 14 51 55" src="https://github.com/user-attachments/assets/94d8d440-d0e4-4a87-afc9-af66472f741d" />
 
 
 
