@@ -149,12 +149,14 @@ Vragen:
 
 <img width="865" alt="Scherm­afbeelding 2025-04-03 om 14 51 55" src="https://github.com/user-attachments/assets/94d8d440-d0e4-4a87-afc9-af66472f741d" />
 
+![image](https://github.com/user-attachments/assets/d0970d0c-f769-455c-aadb-7da445056fb1)
+
+
 ![image](https://github.com/user-attachments/assets/9573c4d5-7c06-467e-858d-984ef79c64ef)
 
 ![image](https://github.com/user-attachments/assets/eeaa17ab-45b1-4aa4-bdfa-c79290a94b34)
 
 
-![image](https://github.com/user-attachments/assets/d0970d0c-f769-455c-aadb-7da445056fb1)
 
 
 
