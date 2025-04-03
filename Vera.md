@@ -125,3 +125,23 @@ De favoriete recepten van de gebruiker worden opgeslagen in MongoDB, in de ‘us
 De gebruikers-ID wordt opgeslagen in de sessie, en met behulp van authMiddleware wordt gecontroleerd of de gebruiker is ingelogd. Als de gebruiker niet is ingelogd, wordt hij/zij doorgestuurd naar de inlogpagina.
 
 Op dit moment werkt het toevoegen van een recept aan de favorieten wel als de gebruiker is ingelogd, maar niet als de gebruiker nog niet is ingelogd. Ik weet niet precies waar de fout zit, dus ga ik dit tijdens het feedback gesprek aan Berry vragen.
+
+### Feedback gesprek
+
+Er was deze week niet echt een feedback gesprek, maar ik ben toch even naar Berry gegaan om mijn vragen te stellen. Ik vroeg hem of ik bij het toevoegen aan favorieten in plaats van de section die hier beneden staat een form moest gebruiken. Dat werd mij aangeraden en dat dit ook zou werken voor het laten werken van het doorsturen naar de inlogpagina.
+
+<img width="1075" alt="Scherm%C2%ADafbeelding%202025-04-03%20om%2019 33 41" src="https://github.com/user-attachments/assets/01943f91-b85e-42d0-ba8d-9c60160c9042" />
+
+## Week 8
+
+Deze week ben ik dus verder gegaan met het toevoegen van favorieten, want in het feed back gesprek zei Berry dat ik een form moest gebruiken in plaats van een section. Je klikt op de submit knop en dan wordt het formulier verstuurd. Dit werkt veel beter en dan hoef ik ook geen extra code in de client-side te plaatsen.
+
+<img width="803" alt="Scherm%C2%ADafbeelding%202025-04-03%20om%2019 29 37" src="https://github.com/user-attachments/assets/5de8e5da-8fa7-4b24-89ed-1914c0d57f59" />
+
+<img width="586" alt="Scherm%C2%ADafbeelding%202025-04-02%20om%2021 43 30" src="https://github.com/user-attachments/assets/5766d73f-db25-46f7-8570-6bbb7e9445f9" />
+
+Hierna ben ik verder gegaan met het ordenen van de server en hierbij het consistent blijven in het gebruik van taal. Eerst heette onze database const receptenCollection = db.collection('recepten'); en dit heb ik gewijzigd door recipesCollection = db.collection('recipes');. Zo hoef je ze ook niet bij elke function aan te roepen en dat scheelt weer regels code.
+
+<img width="328" alt="Scherm%C2%ADafbeelding%202025-04-03%20om%2019 38 15" src="https://github.com/user-attachments/assets/352ab512-97dc-4e4c-afe5-8aaf71a54d89" />
+
+
