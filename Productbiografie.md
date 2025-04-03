@@ -134,6 +134,7 @@ Voor de website zijn er verschillende interacties nodig om de gebruikerservaring
 
 - Deel recepten en interacteer met de vrienden.
 
+# Compententie C Prototypen uitwerken:
 
 ## Opdracht: Uitwerken concept
 
