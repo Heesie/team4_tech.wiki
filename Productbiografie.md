@@ -619,3 +619,24 @@ Er werd ook een probleem opgelost met de registratie, waarbij nieuwe gebruikers 
 Tot slot hebben we het JavaScript-bestand geoptimaliseerd door routes om te zetten naar async functions en herhalingen in de code te minimaliseren door de fetchfromMongoDB functie toe te voegen. Deze verbeteringen maken de website gebruiksvriendelijker, efficiënter en beter georganiseerd.
 
 
+# Bronnenlijst
+
+API Spoonacular. (n.d.). Spoonacular Food API [API documentatie]. Geraadpleegd op 3 april 2025, van https://spoonacular.com/food-api
+
+RecipePuppy API. (n.d.). RecipePuppy API [API documentatie]. Geraadpleegd op 3 april 2025, van https://publicapis.io/recipe-puppy-api
+
+TheMealDB. (n.d.). TheMealDB API [API documentatie]. Geraadpleegd op 3 april 2025, van https://www.themealdb.com/api.php
+
+Tasty API. (n.d.). Tasty API [API documentatie]. Geraadpleegd op 3 april 2025, van https://tasty.co/api
+
+
+Extensions
+
+- Express.js – [Express.js documentation](https://expressjs.com/)
+- MongoDB – [MongoDB Node.js Driver](https://www.npmjs.com/package/mongodb), [MongoDB Official Documentation](https://www.mongodb.com/docs/)
+- bcryptjs – [bcryptjs documentation](https://www.npmjs.com/package/bcryptjs)
+- xss – [xss documentation](https://www.npmjs.com/package/xss)
+- validator – [validator documentation](https://www.npmjs.com/package/validator)
+- Socket.IO – Socket.IO documentation
+- dotenv – [dotenv documentation](https://www.npmjs.com/package/dotenv)
+- EJS – [EJS documentation](https://www.npmjs.com/package/ejs)
