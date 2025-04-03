@@ -366,14 +366,13 @@ Planning voor aankomende week:
 ## functies van onze app uitgebreid toegelicht:
 
 
-1. Beginscherm: dit moet optie geven om de hele app te doorlopen zonder in te loggen <img width="321" alt="Scherm­afbeelding 2025-03-05 om 11 26 24" src="https://github.com/user-attachments/assets/1ddecf19-0d94-40ae-85bb-48a6a174a246"/>  
-
+1. Beginscherm: dit moet optie geven om de hele app te doorlopen zonder in te loggen
 2. Filteropties: Japans, mexicaans, etc. -> glutenvrij, lactosevrij, vegetarisch, etc. -> makkelijk/moeilijk -> (pittigheid)
-  <img width="281" alt="Scherm­afbeelding 2025-03-05 om 11 36 36" src="https://github.com/user-attachments/assets/8ccb9eac-f2a7-4eac-819e-bb55d7385893" />
+
 
 
 3. Zoekfunctie: gebruiker kan op basis van trefwoorden een recept vinden. bijvoorbeeld: ingrediënt of burrito
-<img width="278" alt="Scherm­afbeelding 2025-03-05 om 11 36 42" src="https://github.com/user-attachments/assets/5f1590f6-6d4a-4316-9e15-44a81b875b81" />
+
 
 
 4. Recepten:  gebruiker kan scrollen door verschillende recepten, zodra de gebruiker op recept drukt wordt dit uitgelicht en komt er te staan wat nodig is, hoe lang het koken duurt, aantal punten wat je krijgt zodra het is gekookt, etc.
@@ -383,7 +382,7 @@ Planning voor aankomende week:
 6. Log in: Deze functie komt later tevoorschijn zodra er een recept wordt opgeslagen, of wanneer de gebruiker zijn/haar punten wil opslaan/tonen aan de andere vrienden/medespelers van deze app.
 
 y. Generator: Deze functie is voor gebruikers die nog overige ingred
-<img width="262" alt="Scherm­afbeelding 2025-03-05 om 11 31 38" src="https://github.com/user-attachments/assets/daea4034-a6f3-47e2-89f3-57fb7fd694bd" />
+<img width="262" alt="Scherm­afbeelding 2025-03-05 om 11 31 
 iënten in hun koelkast hebben liggen en die daar graag een recept van willen maken.
 
 ## Mood board
@@ -404,20 +403,46 @@ Planning:
 # Week 4:
 
 # Week 5:
+Deze week hebben we ons gericht op het implementeren van de registratie- en inlogfunctionaliteiten van de app, met extra aandacht voor validatie en beveiliging. Omdat Louise de stijl verder oppakt, hebben wij ons voornamelijk gefocust op het opzetten van een solide authenticatiesysteem.
 
-Productfeedback
+We hebben bepaald welke gegevens noodzakelijk zijn voor registratie en inlog: alleen een volledige naam, e-mail en wachtwoord. Dit minimaliseert onnodige gegevensverzameling en beschermt de privacy van gebruikers. Vervolgens hebben we de inlog- en registratiepagina’s in EJS opgezet en gestyled met CSS. Tijdens het testen ondervonden we een probleem waarbij de ‘Log in’-knop niet functioneerde. Na overleg met Danny bleek dat de pagina zichzelf niet kon herladen. Door res.send('Inloggen succesvol!'); toe te voegen, hebben we dit opgelost.
 
+Om de beveiliging te versterken, hebben we XSS-filtering geïmplementeerd en validator.js gebruikt om e-mailadressen en wachtwoorden te controleren. Voor wachtwoorden gelden nu strengere eisen: minimaal 8 tekens, minstens één hoofdletter en één cijfer. De registratie is gekoppeld aan MongoDB, waarbij wachtwoorden worden gehasht met bcrypt.js om de veiligheid te waarborgen.
 
-Gebruikerstest
+Tijdens een feedbackgesprek kregen we waardevolle inzichten om de gebruikerservaring te verbeteren. Berry wees erop dat het vragen van een volledige naam privacygevoelig kan zijn. Een mogelijke oplossing is het genereren van een willekeurige gebruikersnaam. Daarnaast werd aangeraden om foutmeldingen duidelijk bovenaan de pagina te tonen en een oog-icoontje toe te voegen voor wachtwoordweergave in plaats van een dubbel invoerveld.
 
-Verzamelde feedback:
+Verder hebben we gewerkt aan het responsive maken van de header en navigatiebalk. Voor mobiele schermen is een hamburger-menu toegevoegd, dat met een JavaScript-functie opent en sluit.
 
-Geïdentificeerde verbeteringen
-
-Plan van aanpak
+Tot slot hebben we de API-koppeling opgezet en alle endpoints toegevoegd. Met behulp van ChatGPT hebben we gekeken welke endpoints relevant zijn om de website sneller te laten laden. We hebben geprobeerd de API-data te koppelen aan de recepten op het mainscherm, wat gelukt is. De code staat nu nog als Embedded JavaScript in EJS, maar we zijn van plan dit om te zetten naar een los script in het <script>-gedeelte.
 
 # Week 6:
+Deze week hebben we ons gefocust op het verbeteren van de filteropties, het responsive design en het optimaliseren van de gebruikerservaring bij registratie en inloggen.
 
+Filters en dataweergave
+
+We hebben de filteropties een betere opmaak gegeven en ze werkend gemaakt. Eerst hebben we onderzocht hoe de recepten in de MongoDB-database zijn opgeslagen en hierop de filters aangepast. We hebben ervoor gezorgd dat gebruikers kunnen zien welke filter is geselecteerd en werken nog aan de opmaak voor het geselecteerde filters-gedeelte.
+
+Responsive design en styling
+
+Om de website volledig responsive te maken, hebben we verschillende aanpassingen doorgevoerd. We hebben een consistent design gecreëerd door custom properties in CSS te gebruiken voor borders, shadows, radius, kleuren en achtergrondkleuren. Dit zorgt voor een efficiëntere en beter onderhoudbare code.
+
+Daarnaast hebben we besloten het logo te wijzigen naar Cook Buddy, om de nadruk te leggen op het matchen van recepten.
+
+Notificaties en gebruikerservaring
+
+We hebben een notificatiefunctie toegevoegd: wanneer een gebruiker een recept liket, krijgt hij/zij een melding dat het recept is toegevoegd aan de favorieten.
+
+Bij het testen van het registratieformulier merkten we op dat bij een ongeldig wachtwoord de ingevoerde naam en het e-mailadres verdwenen. Dit was niet uit feedback voortgekomen, maar iets wat we zelf als storend ervaarden. Daarom hebben we dit aangepast, zodat deze gegevens behouden blijven bij foutmeldingen. Ook hebben we de tip verwerkt om foutmeldingen bovenaan de pagina te tonen.
+
+Verder hebben we een functie toegevoegd waarmee een willekeurige gebruikersnaam gegenereerd kan worden. Momenteel gebeurt dit client-side via JavaScript, maar we willen dit nog aanpassen naar server-side, omdat dit veiliger en efficiënter is. In de toekomst willen we dit uitbreiden met unieke gebruikersnamen via de package unique-username-generator.
+
+Sessies en authenticatie
+
+We hebben sessies geïmplementeerd in de app. Bij het inloggen worden de gebruikersgegevens (userId, username, email) opgeslagen in de sessie. De sessie heeft een vervaldatum van 24 uur en wordt beheerd met cookies. Door ‘httpOnly: true’ en ‘secure: process.env.NODE_ENV === 'production'’ te gebruiken, hebben we de sessiebeveiliging versterkt.
+
+Daarnaast hebben we een accountpagina toegevoegd waar gebruikers hun gebruikersnaam en e-mailadres kunnen zien. Alleen ingelogde gebruikers hebben toegang tot deze pagina, wat we hebben gerealiseerd via authMiddleware. Eerst werkte dit niet correct, omdat alle bezoekers automatisch een sessie kregen. Door de extra controle ‘!req.session.userId’ toe te voegen, hebben we ervoor gezorgd dat alleen ingelogde gebruikers toegang hebben.
+
+Op de accountpagina kan de gebruiker uitloggen, waarbij de sessie wordt beëindigd.
 
 # Week 7
 
@@ -543,14 +568,13 @@ Antwoord: Dat als je op je favorieten klikt dat je eerst moet inloggen.
 Vraag 5: Mist er iets op de cards van de gerechten op de main pagina?
 Antwoord: Nee.
 
-Vakkundig en onderzoekend ontwerpen
+Belangrijkste inzichten
+Favorieten: Pop-up bevat foutief uitroepteken.
+Zoekfunctie: Autocorrect gewenst.
+Filters: Woorden en dropdown duidelijker maken.
+Account: Wachtwoordeisen bij registratie duidelijker tonen.
+Vormgeving: Marges, hiërarchie en klikbare elementen verbeteren.
+Extra: Vegetarische filter en login vóór liken toevoegen.
 
-Georganiseerd en professioneel ontwerpen
-
-Samen ontwerpen
-
-Prototypen uitwerken
-
-
-Evalueren 
+# Week 7
 
