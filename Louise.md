@@ -148,7 +148,6 @@ Laatste les vandaag heb ik gewerkt aan het notificatiesysteem voor het liken van
 Notificatie bij het liken zonder account:
 Op dit moment moet een gebruiker ingelogd zijn om een recept te kunnen liken. Als iemand zonder account op de like-knop drukt, wordt hij direct doorgestuurd naar de loginpagina. Dit werkte al goed, maar ik wilde ook een duidelijke feedbackmelding geven aan de gebruiker. Daarom heb ik in de functie authMiddleware een stukje code toegevoegd dat een notificatie toont wanneer iemand probeert te liken zonder ingelogd te zijn. In server.js heb ik een extra regel toegevoegd om dit te ondersteunen. Daarnaast heb ik in het script van de /login-server een notificatie toegevoegd die verschijnt op de loginpagina.
 <img width="555" alt="Scherm­afbeelding 2025-04-03 om 16 31 45" src="https://github.com/user-attachments/assets/2e216d97-e203-4c5d-9fbc-7e126c22c8b6" />
-<img width="166" alt="Scherm­afbeelding 2025-04-03 om 16 31 55" src="https://github.com/user-attachments/assets/0d41f9aa-a2ba-4565-aef0-67c13d2bffbe" />
 
 
 
