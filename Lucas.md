@@ -151,10 +151,12 @@ Vragen:
 
 ![image](https://github.com/user-attachments/assets/9573c4d5-7c06-467e-858d-984ef79c64ef)
 
+![image](https://github.com/user-attachments/assets/eeaa17ab-45b1-4aa4-bdfa-c79290a94b34)
+
+
 ![image](https://github.com/user-attachments/assets/d0970d0c-f769-455c-aadb-7da445056fb1)
 
 
-![image](https://github.com/user-attachments/assets/eeaa17ab-45b1-4aa4-bdfa-c79290a94b34)
 
 ![image](https://github.com/user-attachments/assets/f0261a9d-f261-4593-b024-8515f5093d00)
 
