@@ -157,10 +157,10 @@ Vragen:
 ![image](https://github.com/user-attachments/assets/9573c4d5-7c06-467e-858d-984ef79c64ef)
 4. Op deze afbeelding zijn meerdere filteropties geselecteerd. de recepten worden ook gefilterd op basis van de filteropties.
 ![image](https://github.com/user-attachments/assets/eeaa17ab-45b1-4aa4-bdfa-c79290a94b34)
-5. 
+5. De gebruiker kan ook op de kruisjes drukken om de geselecteerde filters weer te deselecteren. Dit zie je op de afbeelding hieronder
 ![image](https://github.com/user-attachments/assets/f0261a9d-f261-4593-b024-8515f5093d00)
 
-Deze week heb ik veel opschoning gedaan aan ons javascript bestand, Ik heb bijvoorbeeld de routes die ik eerst heb gemaakt veranderd naar async functions. Hierin heb ik ook gebruik gemaakt van de fetchfromMongoDB function zodat we niet steeds dezelfde variabelen hoeven te gebruiken in alle routes waar data uit de database moet komen te staan een voorbeeld hiervan:
+- Deze week heb ik veel opschoning gedaan aan ons javascript bestand, Ik heb bijvoorbeeld de routes die ik eerst heb gemaakt veranderd naar async functions. Hierin heb ik ook gebruik gemaakt van de fetchfromMongoDB function zodat we niet steeds dezelfde variabelen hoeven te gebruiken in alle routes waar data uit de database moet komen te staan een voorbeeld hiervan:
 
 <img width="745" alt="image" src="https://github.com/user-attachments/assets/a8d358e1-dd24-40ea-81be-74ad2e10acf2" />
 
