@@ -141,3 +141,26 @@ Daarnaast heb ik opnieuw gewerkt aan het verbeteren van de responsiviteit van de
 Een groot deel van mijn tijd deze week heb ik besteed aan het opschonen van de CSS-bestanden. De structuur was chaotisch: er stonden verwijzingen naar elementen die niet meer bestonden en de opmaak was rommelig. Ik heb overbodige regels verwijderd, de code beter geordend en ervoor gezorgd dat alles efficiënter is opgebouwd. Ik ben begonnen met het maken van css bestanden voor elk ejs. Dit ga ik wel in de laatste week veranderen. Ik ga namelijk de styles in de html zelf zetten. Maar eerst begon ik met het ontleden van de css.Zo kreeg ik overzicht van de styles.  Door deze verbeteringen is de website niet alleen visueel consistenter en prettiger in gebruik, maar ook technisch beter georganiseerd en gemakkelijker uit te breiden in de toekomst.
 
 <img width="204" alt="Scherm­afbeelding 2025-03-31 om 20 19 09" src="https://github.com/user-attachments/assets/4ae11ff3-4ee2-4553-a4b2-0a70b0e4619a" />
+
+
+Laatste les vandaag heb ik gewerkt aan het notificatiesysteem voor het liken van recepten en de gebruikerservaring bij het inloggen en registreren verbeterd.
+
+Notificatie bij het liken zonder account:
+Op dit moment moet een gebruiker ingelogd zijn om een recept te kunnen liken. Als iemand zonder account op de like-knop drukt, wordt hij direct doorgestuurd naar de loginpagina. Dit werkte al goed, maar ik wilde ook een duidelijke feedbackmelding geven aan de gebruiker. Daarom heb ik in de functie authMiddleware een stukje code toegevoegd dat een notificatie toont wanneer iemand probeert te liken zonder ingelogd te zijn. In server.js heb ik een extra regel toegevoegd om dit te ondersteunen. Daarnaast heb ik in het script van de /login-server een notificatie toegevoegd die verschijnt op de loginpagina.
+<img width="555" alt="Scherm­afbeelding 2025-04-03 om 16 31 45" src="https://github.com/user-attachments/assets/2e216d97-e203-4c5d-9fbc-7e126c22c8b6" />
+<img width="166" alt="Scherm­afbeelding 2025-04-03 om 16 31 55" src="https://github.com/user-attachments/assets/0d41f9aa-a2ba-4565-aef0-67c13d2bffbe" />
+
+
+
+Aanpassing van de grid op de liked-pagina:
+Ik heb ook de layout van de liked-pagina verbeterd. Hiervoor heb ik meerdere @media-queries toegevoegd, zodat de grid zich netjes aanpast aan verschillende schermformaten. Dit zorgt ervoor dat de recepten op zowel grote als kleine schermen overzichtelijk blijven en netjes onder elkaar verschijnen wanneer het scherm kleiner wordt.
+
+<img width="883" alt="Scherm­afbeelding 2025-04-03 om 16 
+<img width="342" alt="Scherm­afbeelding 2025-04-03 om 16 33 27" src="https://github.com/user-attachments/assets/c3a801f8-99c7-46e6-8cbf-3d3f6f94a77a" />
+33 04" src="https://github.com/user-attachments/assets/27e13fac-e102-4cf8-aa76-3ded9eceff9d" /> 
+
+Probleem bij het registreren:
+Tijdens het testen kwam ik een probleem tegen. Wanneer een gebruiker een nieuw account aanmaakt, wordt hij automatisch doorgestuurd naar de loginpagina. Maar op dat moment krijgt hij direct de melding: "You need to be logged in to like this recipe." terwijl hij zich net heeft geregistreerd en nog niet eens iets heeft geliket. Dit is verwarrend, omdat de melding niet relevant is voor het registratieproces.
+
+Oplossing (voor nu):
+Ik heb verschillende manieren geprobeerd om dit probleem op te lossen, maar vanwege tijdgebrek heb ik besloten de functie voorlopig zo te laten. Dit betekent dat een nieuwe gebruiker na registratie nog steeds die melding krijgt. Op een later moment kan ik dit verder onderzoeken en verbeteren, bijvoorbeeld door een onderscheid te maken tussen een login- en registratiemelding.
