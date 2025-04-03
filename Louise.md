@@ -164,3 +164,6 @@ Tijdens het testen kwam ik een probleem tegen. Wanneer een gebruiker een nieuw a
 
 Oplossing (voor nu):
 Ik heb verschillende manieren geprobeerd om dit probleem op te lossen, maar vanwege tijdgebrek heb ik besloten de functie voorlopig zo te laten. Dit betekent dat een nieuwe gebruiker na registratie nog steeds die melding krijgt. Op een later moment kan ik dit verder onderzoeken en verbeteren, bijvoorbeeld door een onderscheid te maken tussen een login- en registratiemelding.
+Ook heb ik de nieuwe chat functie vormgegeven met de kleuren van het stijlblad
+
+<img width="477" alt="Scherm­afbeelding 2025-04-03 om 17 23 15" src="https://github.com/user-attachments/assets/2bbd3283-6431-49d1-9b97-2cfe4900dbe1" />
