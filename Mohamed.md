@@ -2,6 +2,16 @@
 
 ## WEEK 1
 
+We hebben bepaald dat ik de backend doe en dat ik hulp krijg van teamgenoten als ik er niet uit kom.
+
+Teamrol Backend 
+NodeJS en NPM 
+Dynamische website bouwen met module Express 
+Routing van pagina’s 
+MongoDB database gebruiken
+
+
+
 
 Deze week zijn we begonnen met het bedenken van een idee voor de app voor de groepsopdracht. Hierbij heeft ieder teamlid een aantal ideeën bedacht en daarbij bedacht hoe die uit te werken. 
 
