@@ -147,7 +147,8 @@ Vragen:
 # Week 8
 
 
-- Deze week heb ik de filteropties veranderd. Ik heb een pijltje toegevoegd aan de filteropties, zodat het duidelijker is voor de gebruiker dat het gaat om een dropdownmenu. 
+- Deze week heb ik de filteropties veranderd. Ik heb een pijltje toegevoegd aan de filteropties, zodat het duidelijker is voor de gebruiker dat het gaat om een dropdownmenu. Ook heb ik toegevoegd dat de gebruikjer ziet welke filters er zijn geselecteerd. Hij/Zij heeft ook de keuze om de filters te verwijderen.
+
 1. Op deze afbeelding zijn de filter buttons te zien met pijltje.
 <img width="400" alt="Scherm­afbeelding 2025-04-03 om 14 51 55" src="https://github.com/user-attachments/assets/94d8d440-d0e4-4a87-afc9-af66472f741d" />
 
