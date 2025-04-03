@@ -19,7 +19,9 @@ Lucas
 **1. Spoonacular API**
 
 Deze API https://spoonacular.com/food-api lijkt erg geschickt voor ons concept, omdat deze goed aansluit bij de functies die we nodig hebben. Er zijn veel functies mogelijk met deze API, van hoeveelheden voedingswaardes in recepten/ingredienten tot recepten gebaseerd op ingredienten die je over hebt als gebruiker. Meer informatie is hier te vinden: https://spoonacular.com/application/frontend/downloads/spoonacular-api-slides.pdf. Deze API heeft een gratis versie beschikbaar alleen met beperkte verzoeken. Ook moet er rekening gehouden worden met de licenses van deze API. Dit is iets waar wij rekening mee moeten houden als we daadwerkelijk deze API gaan gebruiken.
-<img width="1060" alt="image" src="https://github.com/user-attachments/assets/c5fe31b4-837d-4aab-98cd-e684681b34f4" />
+
+![image](https://github.com/user-attachments/assets/2a5249b5-47c4-4a5f-81c2-5b69bd2bfaf6)
+
 
 **Met de gratis versie van Spoonacular zijn deze functies haalbaar:**
 - _Recepten Opslaan en Organiseren:_ Je kunt recepten van verschillende websites opslaan en deze ordenen in gepersonaliseerde online kookboeken. 
