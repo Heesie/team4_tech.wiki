@@ -155,7 +155,7 @@ Vragen:
 ![image](https://github.com/user-attachments/assets/d0970d0c-f769-455c-aadb-7da445056fb1)
 3. Op deze afbeelding is te zien dat de gebruiker gekozen heeft voor chicken. Wanneer de gebruiker een filteroptie heeft geselecteerd komt dit in beeld bij "Selected filters"
 ![image](https://github.com/user-attachments/assets/9573c4d5-7c06-467e-858d-984ef79c64ef)
-4. 
+4. Op deze afbeelding zijn meerdere filteropties geselecteerd. de recepten worden ook gefilterd op basis van de filteropties.
 ![image](https://github.com/user-attachments/assets/eeaa17ab-45b1-4aa4-bdfa-c79290a94b34)
 5. 
 ![image](https://github.com/user-attachments/assets/f0261a9d-f261-4593-b024-8515f5093d00)
