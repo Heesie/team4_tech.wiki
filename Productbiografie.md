@@ -79,8 +79,8 @@ Voor de website zijn er verschillende interacties nodig om de gebruikerservaring
 
 - Deel recepten en interacteer met de vrienden.
 
-## Scope plane ##
-![image](https://github.com/user-attachments/assets/a3921936-b031-4628-8132-a0fabb5d192d)
+## Structure Plane ##
+![image](https://github.com/user-attachments/assets/8a25dfda-6c52-47ff-97c1-754f5f7702da)
 
 
 # Compententie C Prototypen uitwerken:
