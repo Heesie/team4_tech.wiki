@@ -33,7 +33,9 @@ Deze API https://spoonacular.com/food-api lijkt erg geschickt voor ons concept, 
 De API is helemaal gratis en word verwerkt met Javascript code. 
 
 Voorbeeld: 
-![image](https://github.com/user-attachments/assets/ba1b2f78-2672-4890-91a8-1cfbf90da388)
+
+<img width="637" alt="image" src="https://github.com/user-attachments/assets/4e1ab90e-471c-4fca-ba8c-eb4c4199f9e0" />
+
 
 **3. TheMealDB API**
 
