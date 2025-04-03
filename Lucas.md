@@ -162,6 +162,11 @@ Vragen:
 
 ![image](https://github.com/user-attachments/assets/f0261a9d-f261-4593-b024-8515f5093d00)
 
+Deze week heb ik veel opschoning gedaan aan ons javascript bestand, Ik heb bijvoorbeeld de routes die ik eerst heb gemaakt veranderd naar async functions. Hierin heb ik ook gebruik gemaakt van de fetchfromMongoDB function zodat we niet steeds dezelfde variabelen hoeven te gebruiken in alle routes waar data uit de database moet komen te staan een voorbeeld hiervan:
+
+<img width="745" alt="image" src="https://github.com/user-attachments/assets/a8d358e1-dd24-40ea-81be-74ad2e10acf2" />
+
+
 
 
 
