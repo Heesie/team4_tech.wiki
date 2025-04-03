@@ -4,7 +4,7 @@
 
 We hebben bepaald dat ik de backend doe en dat ik hulp krijg van teamgenoten als ik er niet uit kom.
 
-* Teamrol Backend 
+**Teamrol Backend**
 * NodeJS en NPM 
 * Dynamische website bouwen met module Express 
 * Routing van pagina’s 
