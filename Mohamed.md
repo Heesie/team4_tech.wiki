@@ -159,6 +159,19 @@ hier heb ik een begin gemaakt maar het lukt nog niet echt.
 ![image](https://github.com/user-attachments/assets/2466d420-2d9f-46b7-8f63-ae3b338f240d)
 
 
+## WEEK 6
+
+Ik heb
+
+## WEEK 7
+
+## WEEK 8
+
+Ik heb de chatbox op de website gemaakt die berichten tussen de gematched profielen laat zien. Dit heb ik gedaan d.m.v. van een plugin en de code die ik heb hierbij gebruikt is heb ik mede door een tutorial en chatgpt gemaakt en eerst proberen te snappen en daarna 
+
+
+
+
 Feedback teamleden:
 
 Doorzettingsvermogen
