@@ -167,7 +167,10 @@ Ik heb
 
 ## WEEK 8
 
-Ik heb de chatbox op de website gemaakt die berichten tussen de gematched profielen laat zien. Dit heb ik gedaan d.m.v. van een plugin en de code die ik heb hierbij gebruikt is heb ik mede door een tutorial en chatgpt gemaakt en eerst proberen te snappen en daarna 
+![image](https://github.com/user-attachments/assets/3e1a8af9-96b7-4b14-9b5f-2efe6556be22)
+
+
+Ik heb de chatbox op de website gemaakt die berichten tussen de gematched profielen laat zien. Dit heb ik gedaan d.m.v. van een plugin en de code die ik heb hierbij gebruikt is heb ik mede door een tutorial en chatgpt gemaakt en eerst proberen te snappen en daarna ervoor gezorgd dat de chats ook worden opgeslagen in MongoDB.
 
 
 
